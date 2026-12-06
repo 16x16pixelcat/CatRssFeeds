@@ -2,10 +2,271 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://16x16pixelcat.github.io/CatRssFeeds/index.html</id>
     <title>CatRssFeeds</title>
-    <updated>2026-12-05T06:48:58.725Z</updated>
+    <updated>2026-12-06T06:36:27.252Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://16x16pixelcat.github.io/CatRssFeeds/index.html"/>
     <link rel="self" href="https://16x16pixelcat.github.io/CatRssFeeds/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[KDE Plasma 6.9 makes it easy to assemble your system tray the way you want it]]></title>
+        <id>https://www.xda-developers.com/kde-plasma-69-makes-it-easy-to-assemble-your-system-tray-the-way-you-want-it/</id>
+        <link href="https://www.xda-developers.com/kde-plasma-69-makes-it-easy-to-assemble-your-system-tray-the-way-you-want-it/"/>
+        <updated>2026-12-06T05:56:44.000Z</updated>
+        <summary type="html"><![CDATA[Plus, it'll let you know if something is stopping you from shutting down.]]></summary>
+        <author>
+            <name>Simon Batt</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users]]></title>
+        <id>https://9to5google.com/?p=742473</id>
+        <link href="https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"/>
+        <updated>2026-12-06T01:32:16.000Z</updated>
+        <summary type="html"><![CDATA[After sharing the latest Gemini 4 Neon metrics yesterday, Google on Saturday touted that Antigravity has reached 5 million weekly active users.
+more…]]></summary>
+        <author>
+            <name>Abner Li</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why your DGX Spark cluster runs at half speed, and the 5-minute fix]]></title>
+        <id>https://www.xda-developers.com/why-your-dgx-spark-cluster-runs-at-half-speed-and-the-5-minute-fix/</id>
+        <link href="https://www.xda-developers.com/why-your-dgx-spark-cluster-runs-at-half-speed-and-the-5-minute-fix/"/>
+        <updated>2026-12-06T01:00:21.000Z</updated>
+        <summary type="html"><![CDATA[There's a lot of weirdness in these little boxes and I don't mean the internal workings of the LLMs they run]]></summary>
+        <author>
+            <name>Joe Rice-Jones</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Which agent harness actually survives local models? Claude Code, Codex, OpenCode and Hermes compared]]></title>
+        <id>https://www.xda-developers.com/which-agent-harness-actually-survives-local-models-claude-code-codex-opencode-and-hermes-compared/</id>
+        <link href="https://www.xda-developers.com/which-agent-harness-actually-survives-local-models-claude-code-codex-opencode-and-hermes-compared/"/>
+        <updated>2026-12-06T00:00:21.000Z</updated>
+        <summary type="html"><![CDATA[Knowing how much VRAM you need is only the start]]></summary>
+        <author>
+            <name>Joe Rice-Jones</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I connected Claude with these apps; my Android phone became smarter overnight]]></title>
+        <id>https://www.androidpolice.com/connected-claude-with-these-apps-my-android-phone-became-smarter-overnight/</id>
+        <link href="https://www.androidpolice.com/connected-claude-with-these-apps-my-android-phone-became-smarter-overnight/"/>
+        <updated>2026-12-06T00:00:10.000Z</updated>
+        <summary type="html"><![CDATA[Claude is more than a chatbot]]></summary>
+        <author>
+            <name>Parth Shah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I tested a 4K Netflix stream against a local Plex Blu-ray remux, and dark scenes proved streaming is broken]]></title>
+        <id>https://www.xda-developers.com/i-tested-a-4k-netflix-stream-against-a-local-plex-blu-ray-remux-and-dark-scenes-proved-streaming-is-broken/</id>
+        <link href="https://www.xda-developers.com/i-tested-a-4k-netflix-stream-against-a-local-plex-blu-ray-remux-and-dark-scenes-proved-streaming-is-broken/"/>
+        <updated>2026-12-05T23:01:22.000Z</updated>
+        <summary type="html"><![CDATA[Bright scenes held up pretty well]]></summary>
+        <author>
+            <name>Jasmine Mannan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I send files, check speeds and browse the web on my Android TV now; these 5 apps make it possible]]></title>
+        <id>https://www.androidpolice.com/non-streaming-android-tv-apps-i-cant-live-without/</id>
+        <link href="https://www.androidpolice.com/non-streaming-android-tv-apps-i-cant-live-without/"/>
+        <updated>2026-12-05T23:00:10.000Z</updated>
+        <summary type="html"><![CDATA[These apps will let you do more than streaming with your Android TV]]></summary>
+        <author>
+            <name>Hillary B. Keverenge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I pointed a free local NotebookLM alternative at my Obsidian vault, and now my notes answer back]]></title>
+        <id>https://www.xda-developers.com/pointed-free-local-notebooklm-alternative-at-obsidian-vault-notes-answer-back/</id>
+        <link href="https://www.xda-developers.com/pointed-free-local-notebooklm-alternative-at-obsidian-vault-notes-answer-back/"/>
+        <updated>2026-12-05T22:30:21.000Z</updated>
+        <summary type="html"><![CDATA[Turns out my notes have a lot to say]]></summary>
+        <author>
+            <name>Nolen Jonker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The ports on the back of your router aren't all the same, and plugging into the wrong one costs you speed]]></title>
+        <id>https://www.xda-developers.com/ports-on-back-of-router-arent-same-plugging-into-wrong-one-costs-speed/</id>
+        <link href="https://www.xda-developers.com/ports-on-back-of-router-arent-same-plugging-into-wrong-one-costs-speed/"/>
+        <updated>2026-12-05T22:00:20.000Z</updated>
+        <summary type="html"><![CDATA[Double check where you're plugging your ethernet cables into]]></summary>
+        <author>
+            <name>Jasmine Mannan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This open source app blocker uses Gemini to make me actually do the task before unlocking TikTok]]></title>
+        <id>https://www.androidpolice.com/nichihab-app-blocker-gemini-habit-app/</id>
+        <link href="https://www.androidpolice.com/nichihab-app-blocker-gemini-habit-app/"/>
+        <updated>2026-12-05T22:00:10.000Z</updated>
+        <summary type="html"><![CDATA[The best app that actually gets tasks done]]></summary>
+        <author>
+            <name>Akshay Bhalla</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I turned my old gaming PC into a living room Steam Machine, and it's the best thing I've done with old parts]]></title>
+        <id>https://www.xda-developers.com/i-turned-my-old-gaming-pc-into-a-living-room-steam-machine-and-its-the-best-thing-ive-done-with-old-parts/</id>
+        <link href="https://www.xda-developers.com/i-turned-my-old-gaming-pc-into-a-living-room-steam-machine-and-its-the-best-thing-ive-done-with-old-parts/"/>
+        <updated>2026-12-05T21:30:20.000Z</updated>
+        <summary type="html"><![CDATA[Why I skipped the $1,000 Steam Machine and built one from parts I already owned]]></summary>
+        <author>
+            <name>Ty Sherback</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[YouTube will stop subscription payouts for fully AI-made music]]></title>
+        <id>https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/</id>
+        <link href="https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/"/>
+        <updated>2026-12-05T21:07:17.000Z</updated>
+        <summary type="html"><![CDATA[A big step forward for creators]]></summary>
+        <author>
+            <name>Timi Cantisano</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My PC's 26B model runs on my phone, and it does more than Siri has done for me in a decade]]></title>
+        <id>https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade/</id>
+        <link href="https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade/"/>
+        <updated>2026-12-05T21:00:22.000Z</updated>
+        <summary type="html"><![CDATA[Power of a 26B model, in the palm of my hand]]></summary>
+        <author>
+            <name>Abhinav Raj</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My ESP32 can sense touch with no buttons at all, and it changes how I build controls]]></title>
+        <id>https://www.xda-developers.com/esp32-sense-touch-without-buttons-changes-how-i-build-controls/</id>
+        <link href="https://www.xda-developers.com/esp32-sense-touch-without-buttons-changes-how-i-build-controls/"/>
+        <updated>2026-12-05T20:30:21.000Z</updated>
+        <summary type="html"><![CDATA[The onboard pins are touch-sensitive on their own]]></summary>
+        <author>
+            <name>Tanveer Singh</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I turned my Plex library into a virtual Blockbuster straight out of the 2000s with this Claude-made app]]></title>
+        <id>https://www.xda-developers.com/i-turned-my-plex-library-into-a-virtual-blockbuster-straight-out-of-the-2000s-with-this-claude-made-app/</id>
+        <link href="https://www.xda-developers.com/i-turned-my-plex-library-into-a-virtual-blockbuster-straight-out-of-the-2000s-with-this-claude-made-app/"/>
+        <updated>2026-12-05T20:00:21.000Z</updated>
+        <summary type="html"><![CDATA[Relive memories at a video store while browsing your Plex movie library.]]></summary>
+        <author>
+            <name>Brian Burgess</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I tested Quick Tap on 4 Google Pixel phones; Toggle Flashlight is the only useful setting]]></title>
+        <id>https://www.androidpolice.com/tested-quick-tap-on-4-google-pixel-phones-toggle-flashlight-only-useful-setting/</id>
+        <link href="https://www.androidpolice.com/tested-quick-tap-on-4-google-pixel-phones-toggle-flashlight-only-useful-setting/"/>
+        <updated>2026-12-05T20:00:10.000Z</updated>
+        <summary type="html"><![CDATA[Three Pixels in, I finally found a Quick Tap setting that sticks]]></summary>
+        <author>
+            <name>Oluwaniyi Raji</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I had Gemini and Claude build a bill-splitting Android app]]></title>
+        <id>https://www.androidpolice.com/had-gemini-claude-build-family-bill-splitting-app-we-kept-one/</id>
+        <link href="https://www.androidpolice.com/had-gemini-claude-build-family-bill-splitting-app-we-kept-one/"/>
+        <updated>2026-12-05T18:45:10.000Z</updated>
+        <summary type="html"><![CDATA[I asked Gemini in Antigravity and Claude Code to build a native Android app for splitting household bills. Both were good, but we only kept one.]]></summary>
+        <author>
+            <name>Haroun Adamu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pixel Watch 5 drops to $285, its lowest price yet]]></title>
+        <id>https://www.androidpolice.com/this-is-the-best-price-weve-seen-for-the-pixel-watch-5/</id>
+        <link href="https://www.androidpolice.com/this-is-the-best-price-weve-seen-for-the-pixel-watch-5/"/>
+        <updated>2026-12-05T18:03:22.000Z</updated>
+        <summary type="html"><![CDATA[A smart buy for Wear OS fans]]></summary>
+        <author>
+            <name>Timi Cantisano</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I wanted a Google Photos replacement, so I asked Claude to build one]]></title>
+        <id>https://www.androidpolice.com/i-wanted-google-photos-replacement-so-i-asked-claude-build-one/</id>
+        <link href="https://www.androidpolice.com/i-wanted-google-photos-replacement-so-i-asked-claude-build-one/"/>
+        <updated>2026-12-05T18:00:10.000Z</updated>
+        <summary type="html"><![CDATA[And all it took were a few simple prompts]]></summary>
+        <author>
+            <name>Rajesh Pandey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Garmin's 11-day battery smartwatch just hit its lowest price at $148]]></title>
+        <id>https://www.androidpolice.com/igarmin-smartwatch-with-11-days-of-battery-life-for-148/</id>
+        <link href="https://www.androidpolice.com/igarmin-smartwatch-with-11-days-of-battery-life-for-148/"/>
+        <updated>2026-12-05T17:06:58.000Z</updated>
+        <summary type="html"><![CDATA[The best value smartwatch right now]]></summary>
+        <author>
+            <name>Timi Cantisano</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I tried Pixel's Zoom Enhance on my blurry photos; the results surprised me]]></title>
+        <id>https://www.androidpolice.com/i-tried-pixel-zoom-enhance-on-my-blurry-photos-results-surprised-me/</id>
+        <link href="https://www.androidpolice.com/i-tried-pixel-zoom-enhance-on-my-blurry-photos-results-surprised-me/"/>
+        <updated>2026-12-05T17:00:10.000Z</updated>
+        <summary type="html"><![CDATA[My 10x and 30x shots finally look usable]]></summary>
+        <author>
+            <name>Jade Bryan Jardinico</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested]]></title>
+        <id>https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/</id>
+        <link href="https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/"/>
+        <updated>2026-12-05T12:00:13.000Z</updated>
+        <summary type="html"><![CDATA[The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler.]]></summary>
+        <author>
+            <name>Tushar Mehta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera]]></title>
+        <id>https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/</id>
+        <link href="https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/"/>
+        <updated>2026-12-05T11:00:05.000Z</updated>
+        <summary type="html"><![CDATA[I expected my Sony camera to be my go-to for safari photography. Instead, the vivo X500 Pro Max captured my favorite shots.]]></summary>
+        <author>
+            <name>Dhruv Bhutani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I connected multiple Gmail accounts to ChatGPT — here’s how you can too]]></title>
+        <id>https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/</id>
+        <link href="https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/"/>
+        <updated>2026-12-05T10:00:28.000Z</updated>
+        <summary type="html"><![CDATA[ChatGPT lets me manage four Gmail accounts in one place, something Gemini still can't do.]]></summary>
+        <author>
+            <name>Karandeep Singh</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android 18’s dessert codename is a Japanese treat you’ve probably never tried]]></title>
+        <id>https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/</id>
+        <link href="https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/"/>
+        <updated>2026-12-05T08:48:51.000Z</updated>
+        <summary type="html"><![CDATA[The alphabetical dessert tradition lives on behind the scenes.]]></summary>
+        <author>
+            <name>Adamya Sharma</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google just changed how Android 18 will be released, and here’s the full timeline]]></title>
+        <id>https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/</id>
+        <link href="https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/"/>
+        <updated>2026-12-05T07:33:51.000Z</updated>
+        <summary type="html"><![CDATA[Biweekly Betas, Platform Stability in February, and a stable release in Q2 2027.]]></summary>
+        <author>
+            <name>Adamya Sharma</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Someone used an ESP32-S3 to connect their old printer to Wi-Fi]]></title>
         <id>https://www.xda-developers.com/someone-used-an-esp32-s3-to-connect-their-old-printer-to-wi-fi/</id>
@@ -23764,445 +24025,6 @@ more…]]></summary>
         <summary type="html"><![CDATA[Over half want the feature.]]></summary>
         <author>
             <name>Chandra Steele</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Discord is about to get way, way faster on your Android phone]]></title>
-        <id>https://9to5google.com/?p=735943</id>
-        <link href="https://9to5google.com/2026/11/06/discord-is-about-to-get-way-way-faster-on-your-android-phone/"/>
-        <updated>2026-11-06T18:13:09.000Z</updated>
-        <summary type="html"><![CDATA[A new Discord client built in Rust is looking pretty shiny and clean, even on low-end Android phones.
-more…]]></summary>
-        <author>
-            <name>Nicholas Sutrich</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google is bringing iOS-style Settings icons to Chrome for Android]]></title>
-        <id>https://www.androidauthority.com/chrome-android-colorful-settings-icons-redesign-3732624/</id>
-        <link href="https://www.androidauthority.com/chrome-android-colorful-settings-icons-redesign-3732624/"/>
-        <updated>2026-11-06T18:07:34.000Z</updated>
-        <summary type="html"><![CDATA[The UI makeover is taking shape in Canary.]]></summary>
-        <author>
-            <name>Karandeep Singh Oberoi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lenovo Legion E510 earbuds hit their lowest price this year]]></title>
-        <id>https://www.androidauthority.com/lenovo-legion-e510-earbuds-deal-3732651/</id>
-        <link href="https://www.androidauthority.com/lenovo-legion-e510-earbuds-deal-3732651/"/>
-        <updated>2026-11-06T17:45:48.000Z</updated>
-        <summary type="html"><![CDATA[Lenovo Legion E510 gaming earbuds drop to $48.99 on Amazon, their lowest price this year with USB-C and 7.1 surround sound.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gemini prepares to let parents know when kids discuss self-harm]]></title>
-        <id>https://www.androidauthority.com/gemini-teens-self-harm-alert-3732603/</id>
-        <link href="https://www.androidauthority.com/gemini-teens-self-harm-alert-3732603/"/>
-        <updated>2026-11-06T17:18:33.000Z</updated>
-        <summary type="html"><![CDATA[No more keeping secrets.]]></summary>
-        <author>
-            <name>Stephen Schenck</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon cuts TCL S55H soundbar to near all-time low]]></title>
-        <id>https://www.androidauthority.com/tcl-s55h-soundbar-deal-3732622/</id>
-        <link href="https://www.androidauthority.com/tcl-s55h-soundbar-deal-3732622/"/>
-        <updated>2026-11-06T17:04:38.000Z</updated>
-        <summary type="html"><![CDATA[Save $60 on the TCL S55H soundbar and get fuller TV sound, stronger bass, and a 4.5-star Amazon-rated setup for $99.99.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two more Garmin smartwatches are down to record-low prices]]></title>
-        <id>https://9to5google.com/?p=735926</id>
-        <link href="https://9to5google.com/2026/11/06/garmin-fenix-e-garmin-venu-3s-garmin-deal/"/>
-        <updated>2026-11-06T16:50:41.000Z</updated>
-        <summary type="html"><![CDATA[The Garmin Fenix E and Garmin Venu 3S are for two different types of people, but both are available at a surprisingly low price thanks to these limited-time Garmin deals.
-more…]]></summary>
-        <author>
-            <name>Nicholas Sutrich</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Deals: Best Buy early Black Friday now live, Galaxy S26 Ultra $450 off, Galaxy SmartTag 3 arrives, more]]></title>
-        <id>https://9to5google.com/?p=735929</id>
-        <link href="https://9to5google.com/2026/11/06/deals-best-buy-early-black-friday-galaxy-s26-smarttag-3/"/>
-        <updated>2026-11-06T16:48:13.000Z</updated>
-        <summary type="html"><![CDATA[The giant Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold, Samsung users will find a giant $450 off 2026 Galaxy S26 Ultra in brand new condition joined by today’s launch of the new Samsung Galaxy SmartTag 3 (one for $30 or four for $100) and the new Galaxy Buds On open-earbuds. just be sure to also scope out the rare deals on some of the best podcasting/streaming mics you can buy and even more below. 
-more…]]></summary>
-        <author>
-            <name>Justin Kahn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google is quietly reworking Gemini’s sidebar and testing a new overlay animation]]></title>
-        <id>https://www.androidauthority.com/google-gemini-ui-update-animation-you-tab-apk-teardown-3732589/</id>
-        <link href="https://www.androidauthority.com/google-gemini-ui-update-animation-you-tab-apk-teardown-3732589/"/>
-        <updated>2026-11-06T16:18:13.000Z</updated>
-        <summary type="html"><![CDATA[Meanwhile, the Google app’s You tab could get a Shortcuts section to view or erase your search history.]]></summary>
-        <author>
-            <name>Chethan Rao</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[13-inch MacBook Air with M5 and 1TB SSD falls $250]]></title>
-        <id>https://www.androidauthority.com/13-inch-macbook-air-deal-3732616/</id>
-        <link href="https://www.androidauthority.com/13-inch-macbook-air-deal-3732616/"/>
-        <updated>2026-11-06T15:51:24.000Z</updated>
-        <summary type="html"><![CDATA[Apple’s 13-inch MacBook Air with M5, 16GB RAM, and 1TB SSD is down to $1,349 on Amazon, its lowest price since June.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Galaxy SmartTag 3 hits Samsung online store as single tracker or four-pack]]></title>
-        <id>https://9to5google.com/?p=735921</id>
-        <link href="https://9to5google.com/2026/11/06/galaxy-smarttag-3-available-from-samsung/"/>
-        <updated>2026-11-06T15:38:29.000Z</updated>
-        <summary type="html"><![CDATA[Samsung’s latest generation of item trackers for Galaxy devices is available online in two colors, starting at $29.
-more…]]></summary>
-        <author>
-            <name>Andrew Romero</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sony WH-1000XM5 fall back to half-price on Amazon]]></title>
-        <id>https://www.androidauthority.com/amazon-deal-sony-wh-1000xm5-3732610/</id>
-        <link href="https://www.androidauthority.com/amazon-deal-sony-wh-1000xm5-3732610/"/>
-        <updated>2026-11-06T15:19:02.000Z</updated>
-        <summary type="html"><![CDATA[Sony WH-1000XM5 headphones drop to an all-time low of $198 on Amazon, with premium ANC and up to 30 hours of battery life.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4 fresh AI apps and tools worth trying this week, including an Arc Browser replacement]]></title>
-        <id>https://www.androidauthority.com/new-ai-apps-services-tao-browser-3732359/</id>
-        <link href="https://www.androidauthority.com/new-ai-apps-services-tao-browser-3732359/"/>
-        <updated>2026-11-06T15:15:27.000Z</updated>
-        <summary type="html"><![CDATA[A vibecoded mapping tool, a file-sending service, and a useful screenshot utility for Android also feature.]]></summary>
-        <author>
-            <name>Andy Walker</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Big Google Antigravity update brings Remote Agents, Voice Mode, and redesign]]></title>
-        <id>https://9to5google.com/?p=735905</id>
-        <link href="https://9to5google.com/2026/11/06/google-antigravity-remote-agents-voice-mode/"/>
-        <updated>2026-11-06T15:01:00.000Z</updated>
-        <summary type="html"><![CDATA[Google is rolling out a big update to Antigravity this week that features a new design, Voice Mode, and Remote Agents.
-more…]]></summary>
-        <author>
-            <name>Abner Li</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I bought the knock-off Pixel Watch and Fitbit Air bands, and it’s crazy how good they are [Gallery]]]></title>
-        <id>https://9to5google.com/?p=735581</id>
-        <link href="https://9to5google.com/2026/11/06/google-pixel-watch-fitbit-air-bands-knock-off/"/>
-        <updated>2026-11-06T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[I love swapping out the bands on my Pixel Watch 5 and Fitbit Air, but Google’s official options are not cheap. It doesn’t take long to find a plethora of knock-off Pixel Watch and Fitbit Air bands around the web and, as it turns out, they’re actually really good.
-more…]]></summary>
-        <author>
-            <name>Ben Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Leaker says OPPO may have suspended the Find X10 Ultra]]></title>
-        <id>https://www.androidauthority.com/oppo-find-x10-ultra-development-pause-leak-3732500/</id>
-        <link href="https://www.androidauthority.com/oppo-find-x10-ultra-development-pause-leak-3732500/"/>
-        <updated>2026-11-06T14:19:51.000Z</updated>
-        <summary type="html"><![CDATA[The successor to one of the best camera phones in the business may have been cancelled.]]></summary>
-        <author>
-            <name>Chethan Rao</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google’s November Pixel update is missing, and Android 17 QPR2 may explain why]]></title>
-        <id>https://www.androidauthority.com/google-pixel-android-17-qpr2-november-release-leak-3732519/</id>
-        <link href="https://www.androidauthority.com/google-pixel-android-17-qpr2-november-release-leak-3732519/"/>
-        <updated>2026-11-06T14:19:03.000Z</updated>
-        <summary type="html"><![CDATA[November's missing update has sparked an intriguing theory.]]></summary>
-        <author>
-            <name>Hillary Keverenge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Samsung Galaxy S26 Ultra gets a big $450 Amazon price drop]]></title>
-        <id>https://www.androidauthority.com/amazon-deal-galaxy-s26-ultra-3732569/</id>
-        <link href="https://www.androidauthority.com/amazon-deal-galaxy-s26-ultra-3732569/"/>
-        <updated>2026-11-06T14:14:31.000Z</updated>
-        <summary type="html"><![CDATA[The Samsung Galaxy S26 Ultra is 32% off on Amazon, cutting the price of Samsung's 2026 flagship by a big margin.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Latest Google app reveals Gemini Live’s offline mode requires an online setup]]></title>
-        <id>https://www.androidauthority.com/gemini-live-offline-mode-caveats-apk-teardown-3732544/</id>
-        <link href="https://www.androidauthority.com/gemini-live-offline-mode-caveats-apk-teardown-3732544/"/>
-        <updated>2026-11-06T14:14:19.000Z</updated>
-        <summary type="html"><![CDATA[You should also brace for a limited experience compared to online Gemini Live.]]></summary>
-        <author>
-            <name>Aamir Siddiqui</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Garmin Fenix E plunges $400 to record-low price]]></title>
-        <id>https://www.androidauthority.com/garmin-fenix-e-deal-3732561/</id>
-        <link href="https://www.androidauthority.com/garmin-fenix-e-deal-3732561/"/>
-        <updated>2026-11-06T14:00:50.000Z</updated>
-        <summary type="html"><![CDATA[Garmin Fenix E drops to a record-low $399.99 on Amazon, bringing AMOLED, maps, and multisport tools for half price.]]></summary>
-        <author>
-            <name>Matt Horne</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Samsung’s Galaxy Buds On and SmartTag 3 are now available in the US]]></title>
-        <id>https://www.androidauthority.com/samsung-galaxy-buds-on-smarttag-3-available-us-3732461/</id>
-        <link href="https://www.androidauthority.com/samsung-galaxy-buds-on-smarttag-3-available-us-3732461/"/>
-        <updated>2026-11-06T14:00:49.000Z</updated>
-        <summary type="html"><![CDATA[Samsung's clip-on earbuds and new item tracker are finally here.]]></summary>
-        <author>
-            <name>Akshay Gangwar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Leak: HONOR Robot Phone 2 is in the works, could launch next year]]></title>
-        <id>https://www.androidauthority.com/honor-robot-phone-2-leak-3732477/</id>
-        <link href="https://www.androidauthority.com/honor-robot-phone-2-leak-3732477/"/>
-        <updated>2026-11-06T13:33:25.000Z</updated>
-        <summary type="html"><![CDATA[Fingers crossed for a global release, though.]]></summary>
-        <author>
-            <name>Hadlee Simons</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oppo confirms its next foldable will actually know what a ‘global’ release is]]></title>
-        <id>https://9to5google.com/?p=735752</id>
-        <link href="https://9to5google.com/2026/11/06/oppo-find-n7-global-launch-confirmed/"/>
-        <updated>2026-11-06T13:05:00.000Z</updated>
-        <summary type="html"><![CDATA[The Oppo Find N6 is a stunning foldable but, for the second year in a row, it really stretches the definition of what a “global” release means. Oppo Find N7, apparently, will fix that.
-more…]]></summary>
-        <author>
-            <name>Ben Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You can get a Philips Hue outdoor light strip for nearly 40% off right now]]></title>
-        <id>https://9to5google.com/?p=735817</id>
-        <link href="https://9to5google.com/2026/11/06/philips-hue-outdoor-light-strip-deal/"/>
-        <updated>2026-11-06T12:30:00.000Z</updated>
-        <summary type="html"><![CDATA[If you’re preparing outdoor lighting right now, a great deal on a Philips Hue outdoor light strip can save you both a ton of work, and a lot of dough too.
-more…]]></summary>
-        <author>
-            <name>Ben Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This ESP32 music player can swivel to become a GBA gaming handheld]]></title>
-        <id>https://www.xda-developers.com/this-esp32-music-player-can-swivel-to-become-a-gba-gaming-handheld/</id>
-        <link href="https://www.xda-developers.com/this-esp32-music-player-can-swivel-to-become-a-gba-gaming-handheld/"/>
-        <updated>2026-11-06T04:57:43.000Z</updated>
-        <summary type="html"><![CDATA[It's two devices in one.]]></summary>
-        <author>
-            <name>Simon Batt</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your Windows PC has more auto-starting apps than Task Manager lets on, and you can find them in minutes]]></title>
-        <id>https://www.xda-developers.com/task-manager-hides-auto-start-programs-a-few-simple-tricks-show-the-truth/</id>
-        <link href="https://www.xda-developers.com/task-manager-hides-auto-start-programs-a-few-simple-tricks-show-the-truth/"/>
-        <updated>2026-11-06T01:00:20.000Z</updated>
-        <summary type="html"><![CDATA[Your Windows PC is launching apps Task Manager never shows you]]></summary>
-        <author>
-            <name>Samarveer Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Steam Client Beta - November 5th]]></title>
-        <id>https://store.steampowered.com/news/group/4397053/view/713417405767876796</id>
-        <link href="https://store.steampowered.com/news/group/4397053/view/713417405767876796"/>
-        <updated>2026-11-06T00:21:59.000Z</updated>
-        <summary type="html"><![CDATA[The Steam Client Beta has been updated with the following changes:
-
-General
-
-Fixed an issue where the friends list could get stuck when failing to login at launch and required toggling offline to load the friends list
-
-Fixed a regression that caused the patch notes preview to show the previous patch notes instead of the current ones.
-
-Big Picture Mode
-
-Added Timezone selection entries for locations with changes to daylight savings time, e.g. British Columbia, Alberta, Manitoba.
-
-Linux
-
-Fixed a crash when creating a lobby in games that use the ISteamNetworking interface, e.g. Sons of the Forest]]></summary>
-        <author>
-            <name>steam RSS Feed</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I tried 5 open-source Obsidian alternatives, and one was an easy winner]]></title>
-        <id>https://www.xda-developers.com/tried-5-open-source-obsidian-alternatives-one-was-an-easy-winner/</id>
-        <link href="https://www.xda-developers.com/tried-5-open-source-obsidian-alternatives-one-was-an-easy-winner/"/>
-        <updated>2026-11-06T00:01:20.000Z</updated>
-        <summary type="html"><![CDATA[Five promising apps, one clear winner.]]></summary>
-        <author>
-            <name>Parth Shah</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Big Googlebook November update rolling out with 31 fixes, improvements]]></title>
-        <id>https://9to5google.com/?p=735898</id>
-        <link href="https://9to5google.com/2026/11/05/googlebook-november-update/"/>
-        <updated>2026-11-05T23:41:44.000Z</updated>
-        <summary type="html"><![CDATA[Just over a month after the launch, Google is rolling out the “Googlebook November update” with “many bug fixes, stability improvements, and firmware updates.”
-more…]]></summary>
-        <author>
-            <name>Abner Li</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Before GTA VI comes out, I'm playing the entirety of GTA V completely in my web browser]]></title>
-        <id>https://www.xda-developers.com/before-gta-6-comes-out-you-can-play-gta-v-in-browser-it-runs-perfectly/</id>
-        <link href="https://www.xda-developers.com/before-gta-6-comes-out-you-can-play-gta-v-in-browser-it-runs-perfectly/"/>
-        <updated>2026-11-05T23:00:21.000Z</updated>
-        <summary type="html"><![CDATA[Ctrl+T for Los Santos.]]></summary>
-        <author>
-            <name>Samarveer Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My gaming GPU sat idle most of the day, so I turned it into a local AI server the whole house can use]]></title>
-        <id>https://www.xda-developers.com/my-gaming-gpu-sat-idle-most-of-the-day-so-i-turned-it-into-a-local-ai-server-the-whole-house-can-use/</id>
-        <link href="https://www.xda-developers.com/my-gaming-gpu-sat-idle-most-of-the-day-so-i-turned-it-into-a-local-ai-server-the-whole-house-can-use/"/>
-        <updated>2026-11-05T22:30:20.000Z</updated>
-        <summary type="html"><![CDATA[One Llama.cpp command can turn your PC into an AI server, and it really is that easy]]></summary>
-        <author>
-            <name>Abhinav Raj</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This Intel Core Ultra X7 laptop with a 3K OLED screen is $550 off]]></title>
-        <id>https://www.xda-developers.com/the-550-price-drop-on-this-laptop-is-well-worth-taking-a-look/</id>
-        <link href="https://www.xda-developers.com/the-550-price-drop-on-this-laptop-is-well-worth-taking-a-look/"/>
-        <updated>2026-11-05T22:09:08.000Z</updated>
-        <summary type="html"><![CDATA[Well worth taking a look]]></summary>
-        <author>
-            <name>Timi Cantisano</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Code wrote the Windows setup script I kept putting off, and my fresh installs now finish in 20 minutes]]></title>
-        <id>https://www.xda-developers.com/claude-code-fresh-windows-install-script/</id>
-        <link href="https://www.xda-developers.com/claude-code-fresh-windows-install-script/"/>
-        <updated>2026-11-05T22:00:21.000Z</updated>
-        <summary type="html"><![CDATA[A fresh Windows install now sets itself up while I get coffee.]]></summary>
-        <author>
-            <name>Korbin Brown</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zelda: Ocarina of Time reportedly already runs on PC through an emulator, just hours after its Switch 2 release]]></title>
-        <id>https://www.xda-developers.com/zelda-ocarina-of-time-reportedly-already-runs-on-pc-emulator-just-hours-afterswitch-2-release/</id>
-        <link href="https://www.xda-developers.com/zelda-ocarina-of-time-reportedly-already-runs-on-pc-emulator-just-hours-afterswitch-2-release/"/>
-        <updated>2026-11-05T21:46:17.000Z</updated>
-        <summary type="html"><![CDATA[Lichii emulator seems to be at the forefront of Switch 2 PC emulation.]]></summary>
-        <author>
-            <name>Patrick O'Rourke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I spent $500 to upgrade my aging gaming PC, and it beat buying a new one]]></title>
-        <id>https://www.xda-developers.com/i-spent-500-usd-aging-pc-upgrade-instead-of-buying-new/</id>
-        <link href="https://www.xda-developers.com/i-spent-500-usd-aging-pc-upgrade-instead-of-buying-new/"/>
-        <updated>2026-11-05T21:31:21.000Z</updated>
-        <summary type="html"><![CDATA[A high-end GPU, a modern CPU, and 32GB of RAM]]></summary>
-        <author>
-            <name>Tanveer Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Find Hub rolls out ‘Notify when left behind’ tracker alerts on Android]]></title>
-        <id>https://9to5google.com/?p=735856</id>
-        <link href="https://9to5google.com/2026/11/05/google-find-hub-tracker-alerts/"/>
-        <updated>2026-11-05T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[As previewed in October, Google has added “Notify when left behind” alerts for Find Hub tags and trackers on Android.
-more…]]></summary>
-        <author>
-            <name>Abner Li</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The perfect mini PC for everday use is now down $400 off]]></title>
-        <id>https://www.xda-developers.com/acemagic-m5-mini-pc-500-deal/</id>
-        <link href="https://www.xda-developers.com/acemagic-m5-mini-pc-500-deal/"/>
-        <updated>2026-11-05T21:18:07.000Z</updated>
-        <summary type="html"><![CDATA[Intel Core 5, 16GB of RAM, and 512GB of SSD storage]]></summary>
-        <author>
-            <name>Timi Cantisano</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Payday Aces High review: This year’s must-play multiplayer VR game]]></title>
-        <id>https://9to5google.com/?p=735819</id>
-        <link href="https://9to5google.com/2026/11/05/payday-aces-high-review-meta-quest/"/>
-        <updated>2026-11-05T21:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Join up with three other heisters and get revenge on the billionaire who sent you to jail in the first place in Payday Aces High, now available on Meta Quest, SteamVR, and Steam Frame.
-more…]]></summary>
-        <author>
-            <name>Nicholas Sutrich</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Samsung brings back free doubled storage discount on Galaxy Z Fold 8]]></title>
-        <id>https://9to5google.com/?p=735854</id>
-        <link href="https://9to5google.com/2026/11/05/samsung-galaxy-z-fold-8-doubled-storage-discount/"/>
-        <updated>2026-11-05T20:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Samsung is running its much-loved “double the storage” promo on its Galaxy Z Fold 8 right now.
-more…]]></summary>
-        <author>
-            <name>Ben Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pixel 11 and Pixel 10 at up to $350 off are great phone deals that will only be harder to find in RAMageddon]]></title>
-        <id>https://9to5google.com/?p=735750</id>
-        <link href="https://9to5google.com/2026/11/05/google-pixel-11-10-deals-ramageddon/"/>
-        <updated>2026-11-05T19:05:00.000Z</updated>
-        <summary type="html"><![CDATA[As RAMageddon’s impact squeezes smartphones more and more, great deals on a new smartphone are going to get harder to find. Right now, Google’s Pixel 11 series and the Pixel 10 are $200 off, and that’s absolutely worth a look.
-more…]]></summary>
-        <author>
-            <name>Ben Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Phone by Google 246 beta brings gradient icon redesign on Android]]></title>
-        <id>https://9to5google.com/?p=735846</id>
-        <link href="https://9to5google.com/2026/11/05/phone-by-google-246-new-icon/"/>
-        <updated>2026-11-05T19:04:24.000Z</updated>
-        <summary type="html"><![CDATA[Following the Messages update earlier this week, Phone by Google has received its redesigned gradient icon in the beta channel.
-more…]]></summary>
-        <author>
-            <name>Abner Li</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Razer is getting back into wired earbuds with USB-C; yes, they have RGB]]></title>
-        <id>https://9to5google.com/?p=735843</id>
-        <link href="https://9to5google.com/2026/11/05/razer-releases-usb-c-earbuds-with-rgb/"/>
-        <updated>2026-11-05T19:00:27.000Z</updated>
-        <summary type="html"><![CDATA[Razer just announced a pair of ANC earbuds with a cool take on USB-C, aimed directly at mobile gamers.
-more…]]></summary>
-        <author>
-            <name>Andrew Romero</name>
         </author>
     </entry>
 </feed>
