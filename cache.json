@@ -320,36 +320,6 @@
           "wordCount": 393,
           "title": "Steam Client Beta - November 7th",
           "imageUrl": "https://store.fastly.steamstatic.com/public/shared/images/news/social_share_default.jpg"
-        },
-        {
-          "id": "https://store.steampowered.com/news/app/4165890/view/694277269707816972",
-          "author": null,
-          "description": "The Steam Client Beta has been updated with the following changes:\n\nGeneral\n\nFixed a case where Steam Cloud Sync would incorrectly show a conflict in some games, e.g. Monster Hunter World\n\nSteam Controller\n\nFixed a case where a firmware update would still show up as available for a few seconds after it was applied.\n\nSteam Input\n\nFixed \"Joystick Power Curve\" setting in \"Gyro to Joystick Camera\" and \"Gyro to Joystick Deflection\" modes. This setting was not being applied. If you have changed this setting in the past, you may notice a change in the response - reset this setting if necessary, before tuning further.",
-          "link": "https://store.steampowered.com/news/app/4165890/view/694277269707816972",
-          "publishedOn": "2026-11-07T01:29:43.000Z",
-          "wordCount": 392,
-          "title": "Steam Client Beta - November 6th",
-          "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg"
-        },
-        {
-          "id": "https://store.steampowered.com/news/group/4397053/view/713417567788597256",
-          "author": null,
-          "description": "The Steam Client Beta has been updated with the following changes:\n\nGeneral\n\nFixed a case where Steam Cloud Sync would incorrectly show a conflict in some games, e.g. Monster Hunter World\n\nSteam Controller\n\nFixed a case where a firmware update would still show up as available for a few seconds after it was applied.\n\nSteam Input\n\nFixed \"Joystick Power Curve\" setting in \"Gyro to Joystick Camera\" and \"Gyro to Joystick Deflection\" modes. This setting was not being applied. If you have changed this setting in the past, you may notice a change in the response - reset this setting if necessary, before tuning further.",
-          "link": "https://store.steampowered.com/news/group/4397053/view/713417567788597256",
-          "publishedOn": "2026-11-07T01:27:03.000Z",
-          "wordCount": 393,
-          "title": "Steam Client Beta - November 6th",
-          "imageUrl": "https://store.fastly.steamstatic.com/public/shared/images/news/social_share_default.jpg"
-        },
-        {
-          "id": "https://store.steampowered.com/news/app/4165890/view/694277107352601013",
-          "author": null,
-          "description": "SteamOS 0.5.8 (for Steam Frame) has just been released.\nThis update is for the Steam Frame Beta channel, and includes new features that are still being tested.\nYou can opt into this in Settings > System > System Update Channel.\n\n\n\nCamera Pass Through / Room View:\n\nPC Streaming now supports Room View. Previously, enabling Room View would hide remote content.\n\nYou can now see remote desktop / remote game theater while camera passthrough is active.\n\nPC VR games with OpenXR mixed reality support are now able to blend VR content and camera passthrough. (Example: X-Plane 12)\n\n\nNote: this feature requires also opting into the beta branch of SteamVR on PC\nTo opt into the beta branch of SteamVR on PC, right-click on SteamVR in your Steam library, select Properties, Game Versions & Beta, and choose beta.\n\n\nGeneral\n\nOverlay render quality is now always set to Low on Steam Frame, and the option is hidden. This fixes problems that happened when Ultra was selected.\n\nImproved eye tracking self-calibration.\n\nFixed low-end gamma response, including inconsistencies between eyes, on some headsets.\n\nFixed a permission issue that prevented WebXR from working in Chrome v157.\n\n\nDevelopers:\n\nAllows OpenXR games streamed from PC to use [c]XR_ENVIRONMENT_BLEND_MODE_ALPHA_BLEND[/c].\n\n\nSteamVR has been updated to version 2.19.2.",
-          "link": "https://store.steampowered.com/news/app/4165890/view/694277107352601013",
-          "publishedOn": "2026-11-07T01:15:53.000Z",
-          "wordCount": 392,
-          "title": "SteamOS 0.5.8 Beta for Steam Frame",
-          "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg"
         }
       ]
     },
@@ -464,26 +434,6 @@
           "wordCount": 392,
           "title": "Steam Client Update - November 11th",
           "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg"
-        },
-        {
-          "id": "https://store.steampowered.com/news/app/4165890/view/694277269707816972",
-          "author": null,
-          "description": "The Steam Client Beta has been updated with the following changes:\n\nGeneral\n\nFixed a case where Steam Cloud Sync would incorrectly show a conflict in some games, e.g. Monster Hunter World\n\nSteam Controller\n\nFixed a case where a firmware update would still show up as available for a few seconds after it was applied.\n\nSteam Input\n\nFixed \"Joystick Power Curve\" setting in \"Gyro to Joystick Camera\" and \"Gyro to Joystick Deflection\" modes. This setting was not being applied. If you have changed this setting in the past, you may notice a change in the response - reset this setting if necessary, before tuning further.",
-          "link": "https://store.steampowered.com/news/app/4165890/view/694277269707816972",
-          "publishedOn": "2026-11-07T01:29:43.000Z",
-          "wordCount": 392,
-          "title": "Steam Client Beta - November 6th",
-          "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg"
-        },
-        {
-          "id": "https://store.steampowered.com/news/app/4165890/view/694277107352601013",
-          "author": null,
-          "description": "SteamOS 0.5.8 (for Steam Frame) has just been released.\nThis update is for the Steam Frame Beta channel, and includes new features that are still being tested.\nYou can opt into this in Settings > System > System Update Channel.\n\n\n\nCamera Pass Through / Room View:\n\nPC Streaming now supports Room View. Previously, enabling Room View would hide remote content.\n\nYou can now see remote desktop / remote game theater while camera passthrough is active.\n\nPC VR games with OpenXR mixed reality support are now able to blend VR content and camera passthrough. (Example: X-Plane 12)\n\n\nNote: this feature requires also opting into the beta branch of SteamVR on PC\nTo opt into the beta branch of SteamVR on PC, right-click on SteamVR in your Steam library, select Properties, Game Versions & Beta, and choose beta.\n\n\nGeneral\n\nOverlay render quality is now always set to Low on Steam Frame, and the option is hidden. This fixes problems that happened when Ultra was selected.\n\nImproved eye tracking self-calibration.\n\nFixed low-end gamma response, including inconsistencies between eyes, on some headsets.\n\nFixed a permission issue that prevented WebXR from working in Chrome v157.\n\n\nDevelopers:\n\nAllows OpenXR games streamed from PC to use [c]XR_ENVIRONMENT_BLEND_MODE_ALPHA_BLEND[/c].\n\n\nSteamVR has been updated to version 2.19.2.",
-          "link": "https://store.steampowered.com/news/app/4165890/view/694277107352601013",
-          "publishedOn": "2026-11-07T01:15:53.000Z",
-          "wordCount": 392,
-          "title": "SteamOS 0.5.8 Beta for Steam Frame",
-          "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4165890/6bd6853f3271dd0c2ed557d7cc9c04506711462f/capsule_616x353.jpg"
         }
       ]
     },
@@ -2156,6 +2106,16 @@
       "feedUrl": "https://9to5google.com/feed/",
       "siteUrl": "https://9to5google.com/",
       "articles": [
+        {
+          "id": "https://9to5google.com/?p=741960",
+          "author": "Ben Schoon",
+          "description": "It’s abundantly clear that Google’s Gemini 4 Neon model has struck a chord across the industry, but it also comes at a time when things feel a bit more uneasy but in new, concerning ways.\n9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past issues here.\nSign up below to access the web version.\nmore…",
+          "link": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/",
+          "publishedOn": "2026-12-06T14:00:00.000Z",
+          "wordCount": 4010,
+          "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2025/07/gemini-new-logo-3.jpg?quality=82&strip=all&resize=1200,628"
+        },
         {
           "id": "https://9to5google.com/?p=742473",
           "author": "Abner Li",
@@ -6415,76 +6375,6 @@
           "wordCount": 3660,
           "title": "Google Messages homepage redesign: Pinned chat avatars, bottom search, corner Gemini",
           "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/google-messages-thread-1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=736006",
-          "author": "Ben Schoon",
-          "description": "The Oppo Find X9 Ultra was my favorite new phone of 2026 but, thanks to RAMageddon, the company is apparently canceling its sequel.\nmore…",
-          "link": "https://9to5google.com/2026/11/07/oppo-reportedly-cancels-find-x10-ultra-thanks-to-ramageddon/",
-          "publishedOn": "2026-11-07T12:30:00.000Z",
-          "wordCount": 2936,
-          "title": "Oppo reportedly cancels Find X10 Ultra thanks to RAMageddon",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/oppo-find-x9-ultra-review-17.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=736003",
-          "author": "Ben Schoon",
-          "description": "An issue with Google’s original Nest Doorbell has left live view of the video feed broken for many owners, and there’s no word on a fix just yet.\nmore…",
-          "link": "https://9to5google.com/2026/11/06/google-nest-doorbell-live-view-broken-reports/",
-          "publishedOn": "2026-11-06T23:15:00.000Z",
-          "wordCount": 3067,
-          "title": "Google’s original Nest Doorbell is broken for many right now",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2020/07/google_nest_hello_doorbell_1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=736001",
-          "author": "Ben Schoon",
-          "description": "Following a pre-order date announcement earlier this week, Google’s other Android XR launch partner has now confirmed a December release date for this first batch of glasses.\nmore…",
-          "link": "https://9to5google.com/2026/11/06/android-xr-glasses-release-date-window-confirmed/",
-          "publishedOn": "2026-11-06T22:40:00.000Z",
-          "wordCount": 3084,
-          "title": "Android XR glasses officially get a December release date [Video]",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/samsung-android-xr-glasses-gentle-monster-7.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=735994",
-          "author": "Will Sattelberg",
-          "description": "Welcome to Pixelated episode 124. This week, Damien, Abner, and Will dive into the announcement of Motorola’s flagship return in North America, the Signature 27. Is a $1,600 non-foldable the comeback everyone hoped for, or is this device doomed by rising component costs? Then, with Apple’s HomeView smart display set to launch next week, the gang examines Google’s lack of a modernized competitor and wonder what they’d want to see from a relaunch in 2027.\nEnjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode.\nSponsored by Proton Unlimited: Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link. Thanks to Proton Unlimited for sponsoring the podcast.\n\n\n\n\nSubscribe\nYouTube Podcasts\nPocket Casts\nSpotify\nAmazon Music\nApple Podcasts\nOvercast\nmore…",
-          "link": "https://9to5google.com/2026/11/06/pixelated-124-is-it-time-for-a-nest-hub-comeback/",
-          "publishedOn": "2026-11-06T22:00:00.000Z",
-          "wordCount": 3056,
-          "title": "Pixelated 124: Is it time for a Nest Hub comeback?",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=735935",
-          "author": "Nicholas Sutrich",
-          "description": "Ray-Ban Meta Audio glasses attempt to curb the controversy by removing the cameras, and while they’re still an excellent product, the price makes them harder to recommend.\nmore…",
-          "link": "https://9to5google.com/2026/11/06/ray-ban-meta-audio-review/",
-          "publishedOn": "2026-11-06T21:09:14.000Z",
-          "wordCount": 4965,
-          "title": "Ray-Ban Meta Audio review: Great specs, shame about the price",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/ray-ban-meta-audio-glasses-burbank-wearing-03.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5toys.com/2026/11/06/todays-highlight-google-play-deals-kingdom/",
-          "author": "9to5Toys",
-          "description": "The all-newPixel 11 Pro, Pixel 11 Pro XL, and $100 off all Pixel Watch 5 models. The apps await below. \nmore…",
-          "link": "https://9to5toys.com/2026/11/06/todays-highlight-google-play-deals-kingdom/",
-          "publishedOn": "2026-11-06T20:33:56.000Z",
-          "wordCount": 3820,
-          "title": "Friday’s Android app deals and freebies: Wreckfest, Kingdom Rush 5, Rites of Conquest, more",
-          "imageUrl": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Google-Play-collage-191cc0.webp?resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=735960",
-          "author": "Abner Li",
-          "description": "Following a sizable release last month, Google Health is rolling out another big update with version 5.12.\nmore…",
-          "link": "https://9to5google.com/2026/11/06/google-health-5-12-release-notes/",
-          "publishedOn": "2026-11-06T20:01:43.000Z",
-          "wordCount": 3238,
-          "title": "Google Health 5.12 rolling out with manual blood pressure & pregnancy logging, more",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/fitbit-edge-google-health-app.jpg?quality=82&strip=all&resize=1200,628"
         }
       ]
     },
@@ -6510,6 +6400,66 @@
       "feedUrl": "https://www.androidauthority.com/feed/",
       "siteUrl": "https://www.androidauthority.com/",
       "articles": [
+        {
+          "id": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/",
+          "author": "Akshay Gangwar",
+          "description": "Android Auto's new UI is almost here.",
+          "link": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/",
+          "publishedOn": "2026-12-07T06:11:32.000Z",
+          "wordCount": 2500,
+          "title": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/06/android-auto-dashboard-with-google-meet-icon-hero-image-1.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/",
+          "author": "Hadlee Simons",
+          "description": "This reported figure doesn't apply to outdoor scenarios, but it suggests a welcome improvement.",
+          "link": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/",
+          "publishedOn": "2026-12-07T06:03:53.000Z",
+          "wordCount": 1685,
+          "title": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/10/All-the-apps-on-Samsung-Galaxy-S26-Ultra.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/motorola-razr-flex-2027-cover-screen-leak-3743305/",
+          "author": "Hillary Keverenge",
+          "description": "The upcoming foldable could be useful even when half-open.",
+          "link": "https://www.androidauthority.com/motorola-razr-flex-2027-cover-screen-leak-3743305/",
+          "publishedOn": "2026-12-07T05:49:05.000Z",
+          "wordCount": 2295,
+          "title": "Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/Motorola-Razr-Flex-2027-renders-16.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
+          "author": "Akshay Gangwar",
+          "description": "The update also brings a new \"Data\" button to search for metrics.",
+          "link": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
+          "publishedOn": "2026-12-07T04:49:49.000Z",
+          "wordCount": 1778,
+          "title": "Google Health 5.14 rolls out with customizable Today tab and sleep upgrades",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-health-dashboard-customize-2.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284/",
+          "author": "Adamya Sharma",
+          "description": "We activated Android Auto's upcoming car widgets and walked through the whole setup.",
+          "link": "https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284/",
+          "publishedOn": "2026-12-07T04:42:08.000Z",
+          "wordCount": 3616,
+          "title": "Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-Auo-widgets-mockup-watermarked.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
+          "author": "Harish Jonnalagadda",
+          "description": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
+          "link": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
+          "publishedOn": "2026-12-06T10:00:22.000Z",
+          "wordCount": 4036,
+          "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/bellroy-pixel-2-scaled.jpg"
+        },
         {
           "id": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
           "author": "Tushar Mehta",
@@ -16859,126 +16809,6 @@
           "wordCount": 3028,
           "title": "The best Android browser isn’t on the Play Store. Here’s how to install it",
           "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/solipsism-browser-android-app-aa-home-screen-2.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/underrated-productivity-apps-android-3731000/",
-          "author": "Pankil Shah",
-          "description": "Your algorithm's been hiding these from you this whole time.",
-          "link": "https://www.androidauthority.com/underrated-productivity-apps-android-3731000/",
-          "publishedOn": "2026-11-07T12:00:31.000Z",
-          "wordCount": 3104,
-          "title": "These 5 productivity apps you’ve never heard of deserve a spot on your phone",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/Android-phone-showing-productivity-apps-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/samsung-smarttag-3-alternatives-3729346/",
-          "author": "Andrew Grush",
-          "description": "Need wider Android support? You'll want to check these out.",
-          "link": "https://www.androidauthority.com/samsung-smarttag-3-alternatives-3729346/",
-          "publishedOn": "2026-11-07T11:30:20.000Z",
-          "wordCount": 3094,
-          "title": "5 Bluetooth trackers you should buy instead of the Samsung SmartTag 3",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/smarttag-3-2.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/do-not-trust-google-health-guardian-features-3731200/",
-          "author": "Andy Boxall",
-          "description": "Before trusting the latest Google Health features, we need to read the small print very carefully.",
-          "link": "https://www.androidauthority.com/do-not-trust-google-health-guardian-features-3731200/",
-          "publishedOn": "2026-11-07T11:00:26.000Z",
-          "wordCount": 4600,
-          "title": "I like Google Health’s biggest features of 2026, but I don’t trust them",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/google-health-splash-screen-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/airpods-5-android-experience-3731256/",
-          "author": "Karandeep Singh",
-          "description": "Excellent ANC, frustrating compromises, and a useful workaround.",
-          "link": "https://www.androidauthority.com/airpods-5-android-experience-3731256/",
-          "publishedOn": "2026-11-07T10:30:10.000Z",
-          "wordCount": 3531,
-          "title": "The AirPods 5 blew me away, but Android users should beware",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/Apple-AirPods-5-with-Pixel-10-4-scaled.jpeg"
-        },
-        {
-          "id": "https://www.androidauthority.com/samsung-galaxy-phones-document-scanner-one-ui-8-5-hands-on-3730608/",
-          "author": "Yash Wate",
-          "description": "Scanning documents on a phone has never been this easy.",
-          "link": "https://www.androidauthority.com/samsung-galaxy-phones-document-scanner-one-ui-8-5-hands-on-3730608/",
-          "publishedOn": "2026-11-07T10:00:17.000Z",
-          "wordCount": 3337,
-          "title": "Galaxy phones have a better document scanner now, and it just saved me a ton of hassle",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/samsungs-updated-document-scanner-is-impressive-4.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/google-messages-pinned-chats-redesign-user-reactions-3732689/",
-          "author": "Karandeep Singh Oberoi",
-          "description": "Do you love it or hate it?",
-          "link": "https://www.androidauthority.com/google-messages-pinned-chats-redesign-user-reactions-3732689/",
-          "publishedOn": "2026-11-06T22:27:43.000Z",
-          "wordCount": 2011,
-          "title": "Google Messages’ new pinned chats are dividing users, and we want your take",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/google-messages-pinned-chats.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/google-health-5-12-update-3732684/",
-          "author": "Ryan McNeal",
-          "description": "Google is releasing a big update for the Health app.",
-          "link": "https://www.androidauthority.com/google-health-5-12-update-3732684/",
-          "publishedOn": "2026-11-06T21:50:40.000Z",
-          "wordCount": 2135,
-          "title": "Google Health app 5.12 update revamps glucose, blood pressure, and resilience tracking",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Google-Health-app-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/microsoft-2026-surface-laptop-deal-3732694/",
-          "author": "Matt Horne",
-          "description": "Save 23% off the RRP on Microsoft’s 2026 Surface Laptop with 16GB RAM, 1TB SSD, and a 13.8-inch 2K touchscreen.",
-          "link": "https://www.androidauthority.com/microsoft-2026-surface-laptop-deal-3732694/",
-          "publishedOn": "2026-11-06T21:38:51.000Z",
-          "wordCount": 1603,
-          "title": "Microsoft’s 2026 Surface Laptop gets a $450 Amazon discount",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/microsoft-surface-laptop-2026-featured.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/joaquin-phoenix-smart-glasses-teaser-3732678/",
-          "author": "Stephen Schenck",
-          "description": "Tapping into some Hollywood talent for a short film teaser.",
-          "link": "https://www.androidauthority.com/joaquin-phoenix-smart-glasses-teaser-3732678/",
-          "publishedOn": "2026-11-06T21:15:33.000Z",
-          "wordCount": 2002,
-          "title": "Gentle Monster teases Samsung Android XR glasses with some help from Joaquin Phoenix",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2023/03/smart-glasses-from-above-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/samsung-health-missing-step-history-update-3732669/",
-          "author": "Karandeep Singh Oberoi",
-          "description": "Don't worry, you step data hasn't been wiped clean.",
-          "link": "https://www.androidauthority.com/samsung-health-missing-step-history-update-3732669/",
-          "publishedOn": "2026-11-06T20:37:20.000Z",
-          "wordCount": 1719,
-          "title": "Samsung Health bug leaves users with missing step history",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2023/09/Samsung-Health-Home-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/nest-doorbell-live-view-broken-3732672/",
-          "author": "Ryan McNeal",
-          "description": "Can’t see who’s at the door? You aren't the only one.",
-          "link": "https://www.androidauthority.com/nest-doorbell-live-view-broken-3732672/",
-          "publishedOn": "2026-11-06T20:04:09.000Z",
-          "wordCount": 1418,
-          "title": "Some Nest doorbells have stopped showing the live video feed",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2024/03/google-nest-doorbell-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/fitbit-edge-missing-nfc-3732642/",
-          "author": "Chandra Steele",
-          "description": "Over half want the feature.",
-          "link": "https://www.androidauthority.com/fitbit-edge-missing-nfc-3732642/",
-          "publishedOn": "2026-11-06T18:59:50.000Z",
-          "wordCount": 1810,
-          "title": "Google says almost no one wants NFC in the Fitbit Edge but readers strongly disagree",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/10/fitbit-edge-hands-on-10-scaled.jpg"
         }
       ]
     },
@@ -16987,6 +16817,156 @@
       "feedUrl": "https://www.androidpolice.com/feed/",
       "siteUrl": "https://www.androidpolice.com",
       "articles": [
+        {
+          "id": "https://www.androidpolice.com/this-free-ad-free-android-widget-app-changed-how-my-home-screen-works/",
+          "author": "Rahul Naskar",
+          "description": "The app isn't perfect, but it still has become part of my daily routine",
+          "link": "https://www.androidpolice.com/this-free-ad-free-android-widget-app-changed-how-my-home-screen-works/",
+          "publishedOn": "2026-12-07T00:00:10.000Z",
+          "wordCount": 5415,
+          "title": "This free, ad-free Android widget app changed how my home screen works",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/widgetverse.jpg",
+            "length": "1111",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/widgetverse.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/i-stopped-paying-for-android-launchers-after-1-app-transformed-my-pixel-home-screen/",
+          "author": "Jade Bryan Jardinico",
+          "description": "Folder Widget gave me deep customization without leaving Pixel Launcher",
+          "link": "https://www.androidpolice.com/i-stopped-paying-for-android-launchers-after-1-app-transformed-my-pixel-home-screen/",
+          "publishedOn": "2026-12-06T23:00:10.000Z",
+          "wordCount": 5870,
+          "title": "I stopped paying for Android launchers after this $2 app transformed my Pixel's home screen",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pixel-home-screen-customization-app-folder-widget-8.jpg",
+            "length": "1216",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pixel-home-screen-customization-app-folder-widget-8.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/notch-touch-camera-cutout-shortcuts/",
+          "author": "Akshay Bhalla",
+          "description": "Adding more use to dead space",
+          "link": "https://www.androidpolice.com/notch-touch-camera-cutout-shortcuts/",
+          "publishedOn": "2026-12-06T22:00:10.000Z",
+          "wordCount": 5603,
+          "title": "Notch Touch turned my camera cutout into the single most useful shortcut button on my phone",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261201_085619891-portrait.jpg",
+            "length": "2208",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261201_085619891-portrait.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/i-thought-id-never-pay-for-ai-but-galaxy-claw-is-changing-my-mind/",
+          "author": "Mark Jansen",
+          "description": "Samsung's Galaxy Claw personal agent could be the bit of software that sells me on AI.",
+          "link": "https://www.androidpolice.com/i-thought-id-never-pay-for-ai-but-galaxy-claw-is-changing-my-mind/",
+          "publishedOn": "2026-12-06T18:45:10.000Z",
+          "wordCount": 4850,
+          "title": "I thought I'd never pay for AI, but Galaxy Claw is changing my mind",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/galaxy-claw0explained-bixby.jpg",
+            "length": "1150",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/galaxy-claw0explained-bixby.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/this-open-source-youtube-music-client-for-android-auto-is-better-than-googles-own-app/",
+          "author": "Dhruv Bhutani",
+          "description": "I swapped YouTube Music for this open source app, and Android Auto finally works",
+          "link": "https://www.androidpolice.com/this-open-source-youtube-music-client-for-android-auto-is-better-than-googles-own-app/",
+          "publishedOn": "2026-12-06T18:00:10.000Z",
+          "wordCount": 5690,
+          "title": "This open source YouTube Music client for Android Auto is better than Google's own app",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/bitchord-nowplaying-screen.jpeg",
+            "length": "992",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/bitchord-nowplaying-screen.jpeg"
+        },
+        {
+          "id": "https://www.androidpolice.com/build-pomodoro-timer-with-samsung-routines/",
+          "author": "Pankil Shah",
+          "description": "I didn't need an app for this",
+          "link": "https://www.androidpolice.com/build-pomodoro-timer-with-samsung-routines/",
+          "publishedOn": "2026-12-06T17:00:10.000Z",
+          "wordCount": 4737,
+          "title": "Your Galaxy phone can run a Pomodoro timer without installing a single app",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pomodoro-app-routine-samsung-phone.jpg",
+            "length": "1137",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pomodoro-app-routine-samsung-phone.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/one-ui-95-preparing-smart-charging-reminder-built-it-using-routines/",
+          "author": "Haroun Adamu",
+          "description": "One UI 9.5 will remind you when you miss your usual charging time. I recreated it using Modes and Routines on my Galaxy S24 Ultra.",
+          "link": "https://www.androidpolice.com/one-ui-95-preparing-smart-charging-reminder-built-it-using-routines/",
+          "publishedOn": "2026-12-06T16:00:10.000Z",
+          "wordCount": 6076,
+          "title": "I built One UI 9.5's charging reminder with Samsung Routines",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/galaxy-s26-in-hand-running-one-ui-9-5.jpg",
+            "length": "607",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/galaxy-s26-in-hand-running-one-ui-9-5.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-perplexity-to-find-the-best-tech-christmas-gifts-under-20-which-ai-found-the-best-deals/",
+          "author": "Justice Ekaeze",
+          "description": "I put three of the most popular AI assistants to the test to see which could recommend the best tech gifts for under $20 this Christmas",
+          "link": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-perplexity-to-find-the-best-tech-christmas-gifts-under-20-which-ai-found-the-best-deals/",
+          "publishedOn": "2026-12-06T15:30:10.000Z",
+          "wordCount": 4846,
+          "title": "I asked ChatGPT, Gemini, and Perplexity for tech gifts under $20. Which AI found the best deals?",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/google-gemini-amazon-alexa-copilot-chatgpt-and-bixb.jpg",
+            "length": "1049",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/google-gemini-amazon-alexa-copilot-chatgpt-and-bixb.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/this-free-automation-app-does-what-samsung-modes-and-routines-cannot-do/",
+          "author": "Jamaluddeen Adamu",
+          "description": "Three macros cover the gaps Samsung's Modes and Routines couldn't",
+          "link": "https://www.androidpolice.com/this-free-automation-app-does-what-samsung-modes-and-routines-cannot-do/",
+          "publishedOn": "2026-12-06T14:30:10.000Z",
+          "wordCount": 7495,
+          "title": "I created 3 highly sought-after Galaxy automations that anyone can install for free",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/06/macrodroid-android-featured-image.png",
+            "length": "840",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/06/macrodroid-android-featured-image.png"
+        },
+        {
+          "id": "https://www.androidpolice.com/gemini-missing-link-between-google-keep-docs/",
+          "author": "Anu Joy",
+          "description": "My ideas became a useful Google Docs file in minutes",
+          "link": "https://www.androidpolice.com/gemini-missing-link-between-google-keep-docs/",
+          "publishedOn": "2026-12-06T13:45:10.000Z",
+          "wordCount": 4802,
+          "title": "I used Gemini to turn forgotten Google Keep notes into a handy guide",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/11/floating-google-keep-icons-surrounded-by-gemini-stars-on-a-colorful-blue-to-purple-gradient-background.png",
+            "length": "608",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/11/floating-google-keep-icons-surrounded-by-gemini-stars-on-a-colorful-blue-to-purple-gradient-background.png"
+        },
         {
           "id": "https://www.androidpolice.com/connected-claude-with-these-apps-my-android-phone-became-smarter-overnight/",
           "author": "Parth Shah",
@@ -21014,6 +20994,156 @@
       "feedUrl": "https://www.xda-developers.com/feed/",
       "siteUrl": "https://www.xda-developers.com",
       "articles": [
+        {
+          "id": "https://www.xda-developers.com/someone-got-gta6-working-on-a-lenovo-legion-go-s-and-its-already-looking-quite-promising/",
+          "author": "Simon Batt",
+          "description": "It's not playable, but it is promising.",
+          "link": "https://www.xda-developers.com/someone-got-gta6-working-on-a-lenovo-legion-go-s-and-its-already-looking-quite-promising/",
+          "publishedOn": "2026-12-07T06:38:15.000Z",
+          "wordCount": 4226,
+          "title": "Someone got GTA 6 working on a Lenovo Legion Go S, and it’s already looking quite promising",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gta6-legion-go-featured.jpg",
+            "length": "982",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gta6-legion-go-featured.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/linux-maintainers-may-hopefully-catch-a-break-as-linus-reports-that-patches-are-starting-to-shrink/",
+          "author": "Simon Batt",
+          "description": "Here's hoping that continues.",
+          "link": "https://www.xda-developers.com/linux-maintainers-may-hopefully-catch-a-break-as-linus-reports-that-patches-are-starting-to-shrink/",
+          "publishedOn": "2026-12-07T06:11:41.000Z",
+          "wordCount": 4288,
+          "title": "Linux maintainers may hopefully catch a break as Linus reports that patches are “starting to shrink”",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/img_8630.jpg",
+            "length": "1875",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/img_8630.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/best-file-encryption-windows-linux-port/",
+          "author": "Korbin Brown",
+          "description": "Encryption and rsync can get along after all.",
+          "link": "https://www.xda-developers.com/best-file-encryption-windows-linux-port/",
+          "publishedOn": "2026-12-07T01:00:21.000Z",
+          "wordCount": 5691,
+          "title": "I found the best file encryption for Windows, and it's a port from Linux",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-linux-encryption-featured.avif",
+            "length": "3690",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-linux-encryption-featured.avif"
+        },
+        {
+          "id": "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/",
+          "author": "Ayush Pande",
+          "description": "This app fixed the biggest problem with my local LLMs",
+          "link": "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/",
+          "publishedOn": "2026-12-07T00:01:20.000Z",
+          "wordCount": 5310,
+          "title": "I gave my local LLMs live internet access with a self-hosted app, and their answers finally stopped going stale",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/vane-7.jpg",
+            "length": "7454",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/vane-7.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/just-because-you-can-play-gta-6-at-60fps-doesnt-mean-you-should/",
+          "author": "Hamlin Rozario",
+          "description": "Unless you're fully okay with the compromises.",
+          "link": "https://www.xda-developers.com/just-because-you-can-play-gta-6-at-60fps-doesnt-mean-you-should/",
+          "publishedOn": "2026-12-06T23:00:21.000Z",
+          "wordCount": 5529,
+          "title": "Just because you can play GTA 6 at 60fps doesn't mean you should",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-running-on-tv.jpg",
+            "length": "1033",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-running-on-tv.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/jellyfin-for-games-actually-exists-and-its-surprisingly-useful/",
+          "author": "Dhruv Bhutani",
+          "description": "Gameyfin brings Jellyfin-style browsing to the game files on your NAS",
+          "link": "https://www.xda-developers.com/jellyfin-for-games-actually-exists-and-its-surprisingly-useful/",
+          "publishedOn": "2026-12-06T22:30:21.000Z",
+          "wordCount": 5717,
+          "title": "Jellyfin for games actually exists, and it’s surprisingly useful",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/09/this-self-hosted-app-gameyfin-is-jellyfin-for-games.JPG",
+            "length": "345",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/09/this-self-hosted-app-gameyfin-is-jellyfin-for-games.JPG"
+        },
+        {
+          "id": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+          "author": "Korbin Brown",
+          "description": "Microsoft is still catching up to a '90s idea.",
+          "link": "https://www.xda-developers.com/why-linux-package-managers-beat-windows-app-store/",
+          "publishedOn": "2026-12-06T22:00:21.000Z",
+          "wordCount": 5467,
+          "title": "Linux's package manager is the app store Windows never figured out, and it's 30 years old",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/linux-package-manager-beats-windows-featured.avif",
+            "length": "3190",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/linux-package-manager-beats-windows-featured.avif"
+        },
+        {
+          "id": "https://www.xda-developers.com/gpu-features-i-thought-were-gimmicks-until-i-actually-used-them/",
+          "author": "Hamlin Rozario",
+          "description": "The Nvidia tax makes more sense now.",
+          "link": "https://www.xda-developers.com/gpu-features-i-thought-were-gimmicks-until-i-actually-used-them/",
+          "publishedOn": "2026-12-06T21:30:21.000Z",
+          "wordCount": 6000,
+          "title": "3 GPU features I thought were gimmicks until I actually used them",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/08/geforce-rtx-4090.jpg",
+            "length": "5859",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/08/geforce-rtx-4090.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/asked-claude-code-read-source-open-source-app-use-fix-bugs-myself/",
+          "author": "Anurag Singh",
+          "description": "I no longer have to wait for bug fixes",
+          "link": "https://www.xda-developers.com/asked-claude-code-read-source-open-source-app-use-fix-bugs-myself/",
+          "publishedOn": "2026-12-06T21:00:21.000Z",
+          "wordCount": 5308,
+          "title": "I asked Claude Code to read the source of an open-source app I use every day, and now I fix its bugs myself",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/claude-code-mod-hero.jpg",
+            "length": "2784",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/claude-code-mod-hero.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/best-upgrade-for-3d-printer-was-15-esp32-not-a-new-hotend/",
+          "author": "Shekhar Vaidya",
+          "description": "A cheap sidekick for an expensive AMS.",
+          "link": "https://www.xda-developers.com/best-upgrade-for-3d-printer-was-15-esp32-not-a-new-hotend/",
+          "publishedOn": "2026-12-06T20:30:20.000Z",
+          "wordCount": 5619,
+          "title": "The best upgrade for my 3D printer was a $15 ESP32, not a new hotend",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-humidity-monitor-with-petg-spool.jpeg",
+            "length": "830",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-humidity-monitor-with-petg-spool.jpeg"
+        },
         {
           "id": "https://www.xda-developers.com/kde-plasma-69-makes-it-easy-to-assemble-your-system-tray-the-way-you-want-it/",
           "author": "Simon Batt",
@@ -25483,156 +25613,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/jellyfin-plugin-hero.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/windows-has-a-built-in-ssh-server/",
-          "author": "Abhishek Kumar Mishra",
-          "description": "Set up the optional OpenSSH server in Windows Settings, allow firewall access, and manage WSL containers from phone.",
-          "link": "https://www.xda-developers.com/windows-has-a-built-in-ssh-server/",
-          "publishedOn": "2026-11-07T01:01:20.000Z",
-          "wordCount": 5832,
-          "title": "Windows has a hidden, free SSH server, and I manage every PC in my house from one terminal now",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-openssh-server-page.jpg",
-            "length": "360",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-openssh-server-page.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/samsung-galaxy-s26-ultra-drops-to-950/",
-          "author": "XDA Deals Desk",
-          "description": "It's last generation, but still has top-tier specs.",
-          "link": "https://www.xda-developers.com/samsung-galaxy-s26-ultra-drops-to-950/",
-          "publishedOn": "2026-11-07T00:59:02.000Z",
-          "wordCount": 4796,
-          "title": "The Samsung Galaxy S26 Ultra is under $1,000 for the first time",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-ultra-header.jpg",
-            "length": "596",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-ultra-header.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/i-connected-a-local-llm-to-my-windows-11-clipboard/",
-          "author": "Ayush Pande",
-          "description": "Since everything remains local, I can run inference operations on private clipboard data freely",
-          "link": "https://www.xda-developers.com/i-connected-a-local-llm-to-my-windows-11-clipboard/",
-          "publishedOn": "2026-11-07T00:00:20.000Z",
-          "wordCount": 5438,
-          "title": "I gave my Windows 11 clipboard a local LLM brain, and it made trivial copy-paste operations a lot more productive",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/sirius-ai-tray-assistant-8.jpg",
-            "length": "7830",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/sirius-ai-tray-assistant-8.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/this-300-4k-monitor-packs-fantastic-color-accuracy-and-hits-a-sweet-spot-for-budget-buyers/",
-          "author": "XDA Deals Desk",
-          "description": "Fantastic color accuracy at a price that actually makes sense.",
-          "link": "https://www.xda-developers.com/this-300-4k-monitor-packs-fantastic-color-accuracy-and-hits-a-sweet-spot-for-budget-buyers/",
-          "publishedOn": "2026-11-06T23:15:54.000Z",
-          "wordCount": 4175,
-          "title": "This $300 4K monitor has fantastic color accuracy and is perfect for creatives on a budget",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/11/acer-prodesigner-4k-monitor-front-view.png",
-            "length": "1894",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/11/acer-prodesigner-4k-monitor-front-view.png"
-        },
-        {
-          "id": "https://www.xda-developers.com/tdarr-shrank-media-library-third-cant-tell-difference-tv/",
-          "author": "Anurag Singh",
-          "description": "I got terabytes back without deleting movies or buying another drive",
-          "link": "https://www.xda-developers.com/tdarr-shrank-media-library-third-cant-tell-difference-tv/",
-          "publishedOn": "2026-11-06T23:00:21.000Z",
-          "wordCount": 5301,
-          "title": "Tdarr shrank my media library by a third, and I can't tell the difference on my TV",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/1793849918999.jpg",
-            "length": "3201",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/1793849918999.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/gemini-4-argon-antigravity-claude-code-same-project/",
-          "author": "Joe Rice-Jones",
-          "description": "Vibe coding only goes so far",
-          "link": "https://www.xda-developers.com/gemini-4-argon-antigravity-claude-code-same-project/",
-          "publishedOn": "2026-11-06T22:30:20.000Z",
-          "wordCount": 6166,
-          "title": "I gave Gemini 4 Argon in Antigravity and Claude Code the same messy side project, and only one of them left it better than it found it",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/antigravity-claude-code-on-rtx-spark-laptop-2.jpg",
-            "length": "2861",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/antigravity-claude-code-on-rtx-spark-laptop-2.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/steelseries-arctis-nova-pro-x-deal/",
-          "author": "XDA Deals Desk",
-          "description": "A fantastic battery and multi-console connection at a sharp discount.",
-          "link": "https://www.xda-developers.com/steelseries-arctis-nova-pro-x-deal/",
-          "publishedOn": "2026-11-06T22:08:57.000Z",
-          "wordCount": 4160,
-          "title": "The fantastic SteelSeries Arctis Nova Pro X drops to $130 on Amazon",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/11/steelseries-arctis-nova-pro-x-on-desk.png",
-            "length": "1002",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/11/steelseries-arctis-nova-pro-x-on-desk.png"
-        },
-        {
-          "id": "https://www.xda-developers.com/gpu-hotspot-temp-can-reveal-thermal-paste-problem-regular-temps-wont/",
-          "author": "Hamlin Rozario",
-          "description": "But MSI Afterburner won't show you this metric.",
-          "link": "https://www.xda-developers.com/gpu-hotspot-temp-can-reveal-thermal-paste-problem-regular-temps-wont/",
-          "publishedOn": "2026-11-06T22:01:20.000Z",
-          "wordCount": 5495,
-          "title": "Your GPU hotspot temperature can reveal a thermal paste problem that regular temperatures won't",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/09/liquid-cooled-rtx-4090.jpg",
-            "length": "4999",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/09/liquid-cooled-rtx-4090.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/i-planned-tiny-gaming-pc-without-compromising-performance/",
-          "author": "Tanveer Singh",
-          "description": "Going smaller doesn't necessarily make your PC weaker",
-          "link": "https://www.xda-developers.com/i-planned-tiny-gaming-pc-without-compromising-performance/",
-          "publishedOn": "2026-11-06T21:31:22.000Z",
-          "wordCount": 5741,
-          "title": "I put together a tiny gaming PC build without compromising on performance",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/rtx-3080-gaming-pc-old.png",
-            "length": "7341",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/rtx-3080-gaming-pc-old.png"
-        },
-        {
-          "id": "https://www.xda-developers.com/i-replaced-grammarly-premium-with-a-local-model-on-my-gpu-and-my-drafts-never-leave-my-pc/",
-          "author": "Abhinav Raj",
-          "description": "My local LLM replaces yet another subscription for effectively $0",
-          "link": "https://www.xda-developers.com/i-replaced-grammarly-premium-with-a-local-model-on-my-gpu-and-my-drafts-never-leave-my-pc/",
-          "publishedOn": "2026-11-06T21:01:22.000Z",
-          "wordCount": 5644,
-          "title": "I replaced Grammarly Pro with a local model on my GPU, and my drafts never leave my PC",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/writing-tools-qwen3-6.jpg",
-            "length": "1756",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/writing-tools-qwen3-6.jpg"
         }
       ]
     }
