@@ -12,6 +12,16 @@
       "siteUrl": "https://store.steampowered.com/news/collection/steam/",
       "articles": [
         {
+          "id": "https://store.steampowered.com/news/group/4397053/view/233787838991172702",
+          "author": null,
+          "description": "The Steam Client Beta has been updated with the following changes:\n\nGeneral\n\nFixed an issue where Steam Workshop items could show as 0 B and download again, or not be recognized by games, when the Steam client started with an empty appcache/appinfo.vdf file.  This seems to be caused by some third-party tools that are badly holding/recreating this file.\n\n\nNote: This update was re-published with the following additional change\n\nFixed Vulkan crashes launching Proton games when running Steam through Flatpak.",
+          "link": "https://store.steampowered.com/news/group/4397053/view/233787838991172702",
+          "publishedOn": "2026-12-20T17:49:27.000Z",
+          "wordCount": 392,
+          "title": "Steam Client Beta - December 20th",
+          "imageUrl": "https://store.fastly.steamstatic.com/public/shared/images/news/social_share_default.jpg"
+        },
+        {
           "id": "https://store.steampowered.com/news/app/1675200/view/562550611789218244",
           "author": null,
           "description": "Note: This update is for the Steam Deck Preview channel, and includes new features that are still being tested. You can opt into this in Settings > System > System Update Channel.\n\nNote on Preview Releases\nThis is an early Preview build of SteamOS 3.10, and may contain unexpected bugs or stability issues.  If you encounter problems, please consider filing a bug on the SteamOS issue tracker.\nThe following notes are an overview, and may not include all changes since the previous SteamOS 3.9 Stable Release.\n\nNew in SteamOS 3.10.3\nGeneral\n\nImproved GPU performance on AMD APU devices with IOMMU enabled, including the Legion Go 2\n\nImprove support for third-party overlays in Game Mode (such as the new Discord overlay)\n\nAdd support for MSI Claw A8 built-in microphone\n\nFixed corrupted rendering whe…",
@@ -579,6 +589,26 @@
       "feedUrl": "https://tech.ufdmedia.com/feed.xml",
       "siteUrl": "https://tech.ufdmedia.com/",
       "articles": [
+        {
+          "id": "urn:ufd:topic:JES4ZQAR",
+          "author": null,
+          "description": "Cheaper than a lawyer, until it isn't.",
+          "link": "https://tech.ufdmedia.com/news/chatgpt-helped-a-man-fight-airbnb-in-court-but-it-could-cost-him-JES4ZQAR/?s=rss",
+          "publishedOn": "2026-12-20T13:45:00.000Z",
+          "wordCount": 2745,
+          "title": "Man Who Took On Airbnb With ChatGPT May Not Be Allowed To Show It Evidence",
+          "imageUrl": null
+        },
+        {
+          "id": "urn:ufd:topic:A5JV9GQX",
+          "author": null,
+          "description": "Technically, the AI should be the one walking across the stage.",
+          "link": "https://tech.ufdmedia.com/news/engineer-used-an-ai-agent-to-earn-a-degree-without-learning-a-single-thing-A5JV9GQX/?s=rss",
+          "publishedOn": "2026-12-20T07:45:00.000Z",
+          "wordCount": 2625,
+          "title": "Online College Never Noticed Its Student Was Mostly An AI Agent",
+          "imageUrl": null
+        },
         {
           "id": "urn:ufd:topic:ZBMEA5FG",
           "author": null,
@@ -3956,6 +3986,66 @@
       "feedUrl": "https://9to5google.com/feed/",
       "siteUrl": "https://9to5google.com/",
       "articles": [
+        {
+          "id": "https://9to5google.com/?p=745670",
+          "author": "Ben Schoon",
+          "description": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+          "publishedOn": "2026-12-20T23:45:00.000Z",
+          "wordCount": 2886,
+          "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "id": "https://9to5google.com/?p=745690",
+          "author": "Ben Schoon",
+          "description": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+          "publishedOn": "2026-12-20T21:55:00.000Z",
+          "wordCount": 3634,
+          "title": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "id": "https://9to5google.com/?p=745691",
+          "author": "Abner Li",
+          "description": "The latest release of Google Antigravity introduces custom UI themes, while free users now have access to Remote Agents.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+          "publishedOn": "2026-12-20T21:28:48.000Z",
+          "wordCount": 3446,
+          "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-Custom-Themes.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "id": "https://9to5google.com/?p=745671",
+          "author": "Ben Schoon",
+          "description": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+          "publishedOn": "2026-12-20T21:10:00.000Z",
+          "wordCount": 3769,
+          "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?resize=1200,628"
+        },
+        {
+          "id": "https://9to5google.com/?p=745655",
+          "author": "Ben Schoon",
+          "description": "Google’s 5-year-old Nest Cam models might finally get an update, with the 2021 generation seemingly set for a hardware update according to a new leak.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
+          "publishedOn": "2026-12-20T17:05:00.000Z",
+          "wordCount": 3488,
+          "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2024/09/Google-Nest-Cam-with-Floodlight.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "id": "https://9to5google.com/?p=745647",
+          "author": "Daniel Bader",
+          "description": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of technology.\nmore…",
+          "link": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/",
+          "publishedOn": "2026-12-20T16:56:26.000Z",
+          "wordCount": 4900,
+          "title": "2026 was the year Google caught up",
+          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/Google-gradient-logo-1.jpg?quality=82&strip=all&resize=1200,628"
+        },
         {
           "id": "https://9to5google.com/?p=745622",
           "author": "Abner Li",
@@ -7705,166 +7795,6 @@
           "wordCount": 4250,
           "title": "Galaxy Z Fold 8 features: What you can do on a foldable",
           "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-lavender-2.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739409",
-          "author": "Ben Schoon",
-          "description": "A new leak suggests that Samsung is preparing to copy the iPhone’s Dynamic Island feature in the not-too-distant future, to an extent that not many other Android brands have even done thus far.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/samsung-iphone-dynamic-island-feature-leak/",
-          "publishedOn": "2026-11-21T02:45:00.000Z",
-          "wordCount": 3309,
-          "title": "Samsung might copy the iPhone’s Dynamic Island soon, but it actually looks good [Video]",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-s26-ultra-privacy-display-20.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739336",
-          "author": "Will Sattelberg",
-          "description": "Welcome to Pixelated episode 126. This week, Abner, Damien, and Will discuss Google’s latest Pixel Drop, an AI-centric update that elevates the Pixel 10, makes a long-awaited change to HiLight, and brings custom widgets from Googlebook to smartphones for the first time. Plus: Why is Google Wallet on the iPhone now?\nEnjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode.\nSponsored by Proton Unlimited: Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link. Thanks to Proton Unlimited for sponsoring the podcast.\n\n\n\n\nSubscribe\nYouTube Podcasts\nPocket Casts\nSpotify\nAmazon Music\nApple Podcasts\nOvercast\nmore…",
-          "link": "https://9to5google.com/2026/11/20/pixelated-126-schrodingers-doordash-notification/",
-          "publishedOn": "2026-11-20T21:30:00.000Z",
-          "wordCount": 3008,
-          "title": "Pixelated 126: Schrödinger’s DoorDash notification",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739361",
-          "author": "Nicholas Sutrich",
-          "description": "Viture’s smart display glasses offer official Switch 2 compatibility with the Mobile Dock Mini, and these Black Friday deals even come with free bonus controllers and other accessories.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/viture-black-friday-sale/",
-          "publishedOn": "2026-11-20T20:57:27.000Z",
-          "wordCount": 3517,
-          "title": "Nintendo Switch 2-ready smart glasses from Viture are at their lowest price ever (up to $160 off)",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/viture-beast.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=738444",
-          "author": "Will Sattelberg",
-          "description": "It’s been nearly three years since Best Buy decided to ditch selling physical copies of movies, stripping its inventory from both its brick-and-mortar stores and its online catalog. But with the growing rise of 4K Blu-ray collections as a vinyl-esque collector’s item, the electronics giant has slowly begun dipping its toes back into the physical media game.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/best-buy-brings-back-4k-blu-ray-discs-with-a-slowly-expanding-collection/",
-          "publishedOn": "2026-11-20T20:39:35.000Z",
-          "wordCount": 3237,
-          "title": "Best Buy brings back 4K Blu-ray discs with an expanding collection, in-store availability [U]",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2020/03/Best-Buy-Store-Front.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739324",
-          "author": "Ben Schoon",
-          "description": "Google’s Fitbit Air is one of my favorite products of 2026 and my preferred workout companion, but not being able to see a workout while you’re in the middle of it has been a huge complaint of mine, and the latest Google Health update is fixing that.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/google-health-fitbit-air-workouts-in-progress-card/",
-          "publishedOn": "2026-11-20T19:40:00.000Z",
-          "wordCount": 3086,
-          "title": "Google Health update fixes my biggest Fitbit Air complaint with ‘in-progress’ workout card",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Air-Steph-Curry-.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=736288",
-          "author": "Sponsored Post",
-          "description": "Yes, the Samsung Galaxy S26 Ultra remains a good buy in late 2026 if you want a large-screen Android phone with versatile cameras, an integrated S Pen, and long-term software support. \nThe Galaxy S26 Ultra has aged very well, benefiting from Samsung’s mature hardware and software, along with a host of other quality-of-life improvements gained from its recent update to One UI 9 running Android 17.\nWe’re going to take a deeper dive at what the S26 Ultra is, and how it compares to its cheaper siblings, in a quest to figure out whether it’s still worth your time and money this holiday season.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/is-the-galaxy-s26-ultra-still-a-good-buy-at-the-end-of-2026/",
-          "publishedOn": "2026-11-20T19:12:42.000Z",
-          "wordCount": 4000,
-          "title": "Is the Galaxy S26 Ultra still a good buy at the end of 2026?",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/galaxy-s26-ultra-review-11.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739327",
-          "author": "Abner Li",
-          "description": "Version 5.13 of Google Health is rolling out to Android and iOS with updates across five areas. It’s a modest release that reiterates recent launches.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/google-health-5-13-release-notes/",
-          "publishedOn": "2026-11-20T19:00:55.000Z",
-          "wordCount": 3248,
-          "title": "Google Health 5.13 rolling out: Improved food search, more swimming controls",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-health-logo-1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5toys.com/2026/11/20/todays-highlight-google-play-deals-53/",
-          "author": "9to5Toys",
-          "description": "Day 2 of of Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro, $100 off all Pixel Watch 5 models, the ongoing all-time low Google Home Speaker, and the official Nothing Black Friday deals at up to 49% off. \nmore…",
-          "link": "https://9to5toys.com/2026/11/20/todays-highlight-google-play-deals-53/",
-          "publishedOn": "2026-11-20T18:46:14.000Z",
-          "wordCount": 3393,
-          "title": "Friday’s Android app deals and freebies: Low Story, Tempest, Railways, Super Onion Boy 2, more",
-          "imageUrl": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Google-Play-collage-38d905.webp?resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739128",
-          "author": "Abner Li",
-          "description": "Following the Android deprecation in September, Google Assistant is going away on speakers and smart displays next year. Additionally, Google Home is fully replacing the Nest app in January.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/nest-app-google-assistant/",
-          "publishedOn": "2026-11-20T18:00:00.000Z",
-          "wordCount": 3375,
-          "title": "Google retiring Nest app and Google Assistant on speakers, displays in 2027",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2023/11/nest-app-pixel-1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739296",
-          "author": "Andrew Romero",
-          "description": "Clicks is still on track to release the phone with a physical keyboard within the next few months, but a Communicator launch before the end of this year isn’t looking very likely as shipping gets pushed back.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/clicks-communicator-minor-timeline-delay/",
-          "publishedOn": "2026-11-20T17:51:23.000Z",
-          "wordCount": 3172,
-          "title": "Clicks Communicator hits a supply chain snag, and it isn’t because of RAM",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Clicks-CES-2026-28-of-30.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739259",
-          "author": "Ben Schoon",
-          "description": "Sony’s iconic Walkman headphones are back in the USB-C MDR-3R and, after quickly selling out on launch day, they’ve now been restocked. And, after using them, I can see why they sold out so quickly. \nmore…",
-          "link": "https://9to5google.com/2026/11/20/sony-walkman-mdr-3r-usb-c-headphones-hands-on/",
-          "publishedOn": "2026-11-20T17:45:00.000Z",
-          "wordCount": 3676,
-          "title": "Hands-on: Sony’s Walkman-revival USB-C headphones are back in stock and worth a look",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/sony-mdr-3r-4.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739221",
-          "author": "Nicholas Sutrich",
-          "description": "Garmin and Bark are competing for your money this year, and these sales make it easy to get something fun that’ll keep your kids safe and in touch.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/the-worlds-best-kids-smartwatches-are-up-to-64-off-ahead-of-black-friday/",
-          "publishedOn": "2026-11-20T17:42:20.000Z",
-          "wordCount": 4008,
-          "title": "The two best kids’ smartwatches are $50-$64 off ahead of Black Friday",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/garmin-bounce-2-bark-watch-1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739291",
-          "author": "Ben Schoon",
-          "description": "The latest quarterly data for the US smartphone market reveals that Google Pixel is holding its ground despite the overall market faltering, and the other two major Android brands struggling.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/google-pixel-us-smartphone-market-q3-2026/",
-          "publishedOn": "2026-11-20T17:30:00.000Z",
-          "wordCount": 3214,
-          "title": "Google Pixel held its ground in the US despite a middling Pixel 11 launch",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-canyon-9.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739268",
-          "author": "Ben Schoon",
-          "description": "Despite the fact that Moto Tag 2 has only been on the market for a few months at this point, Motorola is apparently getting Moto Tag 3 out in the not-too-distant future, and it’s already on sale (probably by mistake).\nmore…",
-          "link": "https://9to5google.com/2026/11/20/motorola-moto-tag-3-leak/",
-          "publishedOn": "2026-11-20T17:15:00.000Z",
-          "wordCount": 3677,
-          "title": "Motorola accidentally releases ‘Moto Tag 3’ tracker early with new colors",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/moto-tag-3-amazon-uk-1.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739265",
-          "author": "Andrew Romero",
-          "description": "Rising memory costs are hitting mid-range devices the hardest. The latest report suggests Samsung will increase the price of its Galaxy A device series by 19% next year.\nmore…",
-          "link": "https://9to5google.com/2026/11/20/samsungs-value-galaxy-devices-to-get-more-expensive/",
-          "publishedOn": "2026-11-20T17:07:16.000Z",
-          "wordCount": 3242,
-          "title": "Expect Samsung’s good-value Galaxy devices to get more expensive, report says",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-a17-instagram.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-          "id": "https://9to5google.com/?p=739267",
-          "author": "Justin Kahn",
-          "description": "Day 2 of the giant Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold as well as $100 off all Pixel Watch 5 models. These deals now join the lowest price we have ever tracked on the 2026 Moto Tag 2, a range of TCL NXTPAPER Android tabs from $190, and a chance to land a Galaxy Watch from just $200 over at Amazon. Just be sure to scope out the all-time low on Amazon’s all-new touchscreen Echo Time smart speaker and home hub, this giant collection of Nothing all-time lows – Headphone (a), new (1) Pro, Neo Buds, and more from $17 – and the best price ever on Twelve South AirFly Drive Wireless Android Auto Adapter at $32. All of that and loads more Black Friday deals await below. \nmore…",
-          "link": "https://9to5google.com/2026/11/20/black-friday-deals-moto-tag-2-pixel-watch-galaxy-watch/",
-          "publishedOn": "2026-11-20T16:59:41.000Z",
-          "wordCount": 5544,
-          "title": "Black Friday Week deals: Moto Tag 2 $19, NXTPAPER Tab $190, Pixel Watch, Galaxy Watch, Amazon Echo Time, more",
-          "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/9to5Google-Nov-20.webp?resize=1200,628"
         }
       ]
     },
@@ -7990,6 +7920,51 @@
       "feedUrl": "https://www.androidauthority.com/feed/",
       "siteUrl": "https://www.androidauthority.com/",
       "articles": [
+        {
+          "id": "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/",
+          "author": "Akshay Gangwar",
+          "description": "Your Galaxy phone could soon answer to yet another name.",
+          "link": "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/",
+          "publishedOn": "2026-12-21T04:40:49.000Z",
+          "wordCount": 1870,
+          "title": "Samsung Galaxy phones could soon get a ‘Hey ChatGPT’ wake word",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/",
+          "author": "Adamya Sharma",
+          "description": "Here's yet another look at Moto's incoming wide foldable, and this time, it's on video.",
+          "link": "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/",
+          "publishedOn": "2026-12-21T03:29:06.000Z",
+          "wordCount": 2212,
+          "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch",
+          "enclosure": {
+            "url": "https://www.androidauthority.com/wp-content/uploads/2026/12/Moto.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/Razr-flex-27-14.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+          "author": "Karandeep Singh",
+          "description": "Nano Banana 3 is better at reimagining your photos than editing them.",
+          "link": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+          "publishedOn": "2026-12-20T12:00:19.000Z",
+          "wordCount": 3568,
+          "title": "Google Search can edit your photos with AI — here’s how to use it",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Photos-search-bar-on-Pixel-10a.jpg"
+        },
+        {
+          "id": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+          "author": "Hadlee Simons",
+          "description": "From use-cases and compatible devices to supported locations, here's everything you need to know about Auracast.",
+          "link": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+          "publishedOn": "2026-12-20T11:00:19.000Z",
+          "wordCount": 4297,
+          "title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
+          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/Auracast-on-Samsung-phone-scaled.jpg"
+        },
         {
           "id": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/",
           "author": "Robert Triggs",
@@ -18409,206 +18384,6 @@
           "wordCount": null,
           "title": "How I got Samsung’s best multitasking feature on my Pixel for free",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.androidauthority.com/anker-nano-13-in-1-docking-station-deal-3737772/",
-          "author": "Matt Horne",
-          "description": "Anker's Nano Docking Station is 33% off ahead of Black Friday, matching its lowest price on Amazon.",
-          "link": "https://www.androidauthority.com/anker-nano-13-in-1-docking-station-deal-3737772/",
-          "publishedOn": "2026-11-21T13:39:52.000Z",
-          "wordCount": 1582,
-          "title": "Anker’s 13-in-1 dock with a pop-out travel hub is $50 off",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/Anker-Nano-Laptop-Docking-Station-Press-Image.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/tcl-nxtpaper-11-plus-black-friday-deal-3737826/",
-          "author": "Matt Horne",
-          "description": "TCL's paper-like 11.5-inch tablet is 38% off on Amazon for Prime members, with a stylus and flip case in the box.",
-          "link": "https://www.androidauthority.com/tcl-nxtpaper-11-plus-black-friday-deal-3737826/",
-          "publishedOn": "2026-11-21T13:07:21.000Z",
-          "wordCount": 1652,
-          "title": "Save $142 on the TCL NXTPAPER 11 Plus this Black Friday",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/06/TCL-Nxtpaper-11-Plus-review-image-9.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/sonos-beam-gen-2-deal-3737775/",
-          "author": "Matt Horne",
-          "description": "Save $160 on Sonos's compact Dolby Atmos soundbar, now $10 below its previous best price on Amazon.",
-          "link": "https://www.androidauthority.com/sonos-beam-gen-2-deal-3737775/",
-          "publishedOn": "2026-11-21T12:38:15.000Z",
-          "wordCount": 1593,
-          "title": "Sonos Beam (Gen 2) soundbar drops to a record-low $339",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2024/03/Sonos-Beam-Gen-2-Promo-Image.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/galaxy-watch-7-black-friday-deal-3737771/",
-          "author": "Matt Horne",
-          "description": "Save $100 on Samsung's 40mm Galaxy Watch 7 in Green, its best price on Amazon since last holiday season.",
-          "link": "https://www.androidauthority.com/galaxy-watch-7-black-friday-deal-3737771/",
-          "publishedOn": "2026-11-21T11:57:20.000Z",
-          "wordCount": 1654,
-          "title": "Heads up! Galaxy Watch 7 is 40% off for Black Friday",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/07/Samsung-Galaxy-Watch-7-simple-ultra-face-on-wrist.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/sylvox-black-friday-sale-2026-3737509/",
-          "author": "Ankit Banerjee",
-          "description": "Get big discounts on some of the best weatherproof 4K TVs for patios, pools, and decks.",
-          "link": "https://www.androidauthority.com/sylvox-black-friday-sale-2026-3737509/",
-          "publishedOn": "2026-11-21T09:37:40.000Z",
-          "wordCount": 2965,
-          "title": "Sylvox Black Friday sale: Best outdoor TVs for covered patios, full-sun pools, and gaming",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/sylvox-featured.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/unihertz-teases-new-titan-2-elite-colorway-3737949/",
-          "author": "Ryan McNeal",
-          "description": "The Titan 2 Elite will get a new shade later this month.",
-          "link": "https://www.androidauthority.com/unihertz-teases-new-titan-2-elite-colorway-3737949/",
-          "publishedOn": "2026-11-20T21:59:26.000Z",
-          "wordCount": 1523,
-          "title": "Titan 2 Elite keyboard phone is getting a fresh color, and fans already have guesses",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/06/Unihertz-Titan-2-Elite-against-woods-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/google-health-5-13-update-fitness-features-3737916/",
-          "author": "Karandeep Singh Oberoi",
-          "description": "There's some good news for iPhone users too.",
-          "link": "https://www.androidauthority.com/google-health-5-13-update-fitness-features-3737916/",
-          "publishedOn": "2026-11-20T21:28:12.000Z",
-          "wordCount": 2031,
-          "title": "Google Health 5.13 update makes tracking workouts and meals easier",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Google-Health-Logo-on-phone-screen.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/chatgpt-app-redesign-rollout-3737931/",
-          "author": "Ryan McNeal",
-          "description": "Take a look at the new mobile experience.",
-          "link": "https://www.androidauthority.com/chatgpt-app-redesign-rollout-3737931/",
-          "publishedOn": "2026-11-20T21:17:04.000Z",
-          "wordCount": 1808,
-          "title": "OpenAI’s ChatGPT app redesign adds a dedicated Dots tab",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/pixel-11-pro-three-months-later-poll-results-3737834/",
-          "author": "Chandra Steele",
-          "description": "Over 40% love their phone.",
-          "link": "https://www.androidauthority.com/pixel-11-pro-three-months-later-poll-results-3737834/",
-          "publishedOn": "2026-11-20T20:39:41.000Z",
-          "wordCount": 1774,
-          "title": "Survey finds Pixel 11 Pro owners are mostly happy with their purchase",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/pixel-11-pro-three-months-later-hero-3-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/gemini-gif-generation-rollout-3737901/",
-          "author": "Ryan McNeal",
-          "description": "Gemini follows ChatGPT’s lead with GIF generation.",
-          "link": "https://www.androidauthority.com/gemini-gif-generation-rollout-3737901/",
-          "publishedOn": "2026-11-20T20:10:28.000Z",
-          "wordCount": 1475,
-          "title": "Gemini can now be your go-to source for making GIFs",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/09/gemini-logo-november-2025-2-1000w-562h.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/nest-app-deadline-3737880/",
-          "author": "Stephen Schenck",
-          "description": "Users must also migrate Nest accounts to Google accounts by March 25, 2027.",
-          "link": "https://www.androidauthority.com/nest-app-deadline-3737880/",
-          "publishedOn": "2026-11-20T19:52:17.000Z",
-          "wordCount": 1918,
-          "title": "Google will shut down the Nest app in January 2027",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2021/08/Google-Nest-Cam-Review-2021-Hero-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/mangmi-air-x-pro-teaser-3737851/",
-          "author": "Ryan McNeal",
-          "description": "Mangmi has shared a teaser for its next gaming handheld.",
-          "link": "https://www.androidauthority.com/mangmi-air-x-pro-teaser-3737851/",
-          "publishedOn": "2026-11-20T19:19:51.000Z",
-          "wordCount": 1540,
-          "title": "Mangmi reveals Android-powered Air X Pro gaming handheld, but key specs remain a mystery",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/mangmi-air-x-pro.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/assistant-gemini-home-devices-3737857/",
-          "author": "Stephen Schenck",
-          "description": "Google sets August 2, 2027 cutoff for Assistant on Google Home devices.",
-          "link": "https://www.androidauthority.com/assistant-gemini-home-devices-3737857/",
-          "publishedOn": "2026-11-20T18:54:36.000Z",
-          "wordCount": 1861,
-          "title": "Google Assistant will stop working on smart speakers and displays in August 2027",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/07/google-nest-hub-google-home-speaker-hero-2-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/motorola-moto-tag-3-amazon-leak-familiar-specs-3737811/",
-          "author": "Karandeep Singh Oberoi",
-          "description": "Looks like Motorola wants to give the Moto Tag 2 a fresh coat and call it the Moto Tag 3.",
-          "link": "https://www.androidauthority.com/motorola-moto-tag-3-amazon-leak-familiar-specs-3737811/",
-          "publishedOn": "2026-11-20T18:39:39.000Z",
-          "wordCount": 1915,
-          "title": "Motorola ‘Moto Tag 3’ leaks on Amazon, but it looks just like the Moto Tag 2",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/01/Motorola-Moto-Tag-2-front-in-hand.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/garmin-dog-profiles-3737801/",
-          "author": "Chandra Steele",
-          "description": "Allows users to keep data separate when they exercise with their pet.",
-          "link": "https://www.androidauthority.com/garmin-dog-profiles-3737801/",
-          "publishedOn": "2026-11-20T18:21:10.000Z",
-          "wordCount": 1425,
-          "title": "Garmin smartwatch update makes dogs official workout partners with profiles and badges",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2024/10/Garmin-Fenix-8-AMOLED-flashlight.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/new-gemini-connected-apps-2-3737790/",
-          "author": "Stephen Schenck",
-          "description": "Just in time for holiday shopping!",
-          "link": "https://www.androidauthority.com/new-gemini-connected-apps-2-3737790/",
-          "publishedOn": "2026-11-20T18:11:50.000Z",
-          "wordCount": 1590,
-          "title": "Gemini’s latest Connected Apps additions include Target and major grocery chains",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/05/Gemini-Neural-Expressive-7-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/soundpeats-q40-hd-deal-3737825/",
-          "author": "Matt Horne",
-          "description": "Prime members can save $18 on SoundPEATS' LDAC sports neckband in Blue ahead of Black Friday.",
-          "link": "https://www.androidauthority.com/soundpeats-q40-hd-deal-3737825/",
-          "publishedOn": "2026-11-20T17:42:05.000Z",
-          "wordCount": 1630,
-          "title": "SoundPEATS Q40 HD neckband earbuds get 35% off price drop",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/11/SoundPEATS-Q40-HD-Lifestyle-Featured.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/link-to-windows-extend-display-3737779/",
-          "author": "Ryan McNeal",
-          "description": "Need extra screen space? Your Android tablet or phone could soon become your second PC monitor.",
-          "link": "https://www.androidauthority.com/link-to-windows-extend-display-3737779/",
-          "publishedOn": "2026-11-20T17:26:35.000Z",
-          "wordCount": 1934,
-          "title": "Your Android device could soon become your PC’s second screen via Link to Windows",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2025/07/microsoft-phone-link-to-windows-on-Android-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/google-pixel-11-us-market-share-q3-2026-3737766/",
-          "author": "Karandeep Singh Oberoi",
-          "description": "This comes despite an year-over-over decline.",
-          "link": "https://www.androidauthority.com/google-pixel-11-us-market-share-q3-2026-3737766/",
-          "publishedOn": "2026-11-20T16:46:38.000Z",
-          "wordCount": 1987,
-          "title": "Google gains US smartphone market ground as Samsung and Motorola slip",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-pixel-11-pixel-11-pro-pixel-11-pro-xl-hands-on-3-scaled.jpg"
-        },
-        {
-          "id": "https://www.androidauthority.com/sandisk-512gb-microsd-express-deal-3737773/",
-          "author": "Matt Horne",
-          "description": "Add 512GB of fast storage to your Nintendo Switch 2 for 24% less than this card's usual price on Amazon.",
-          "link": "https://www.androidauthority.com/sandisk-512gb-microsd-express-deal-3737773/",
-          "publishedOn": "2026-11-20T16:26:27.000Z",
-          "wordCount": 1578,
-          "title": "SanDisk’s 512GB microSD Express card drops to $98.99",
-          "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/08/SANDISK-256GB-microSD-Express-Card-Press-Image.jpg"
         }
       ]
     },
@@ -18617,6 +18392,156 @@
       "feedUrl": "https://www.androidpolice.com/feed/",
       "siteUrl": "https://www.androidpolice.com",
       "articles": [
+        {
+          "id": "https://www.androidpolice.com/stopped-treating-gemini-like-chatgpt-it-became-infinitely-more-useful/",
+          "author": "Parth Shah",
+          "description": "Playing to Gemini's unique strengths",
+          "link": "https://www.androidpolice.com/stopped-treating-gemini-like-chatgpt-it-became-infinitely-more-useful/",
+          "publishedOn": "2026-12-21T00:00:10.000Z",
+          "wordCount": 4867,
+          "title": "I stopped treating Gemini like ChatGPT; it became infinitely more useful",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/gemini-app-on-samsung-galaxy-z-flip-phone-showing-task-feature-for-automation.jpg",
+            "length": "1855",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/gemini-app-on-samsung-galaxy-z-flip-phone-showing-task-feature-for-automation.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/gamified-obsidian-notes-free-plugin-writing-more/",
+          "author": "Anu Joy",
+          "description": "This plugin made my note-taking routine more fun",
+          "link": "https://www.androidpolice.com/gamified-obsidian-notes-free-plugin-writing-more/",
+          "publishedOn": "2026-12-20T22:00:10.000Z",
+          "wordCount": 5909,
+          "title": "I turned journaling into a game with a free Obsidian plugin, and it's working",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/obsidian-app-logo-on-a-sticky-note-surrounded-by-crumpled-paper-balls-and-colorful-notes.png",
+            "length": "2740",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/obsidian-app-logo-on-a-sticky-note-surrounded-by-crumpled-paper-balls-and-colorful-notes.png"
+        },
+        {
+          "id": "https://www.androidpolice.com/ditched-android-launcher-for-claude-build-home-screen-works-better/",
+          "author": "Haroun Adamu",
+          "description": "I asked Claude Code to build me an Android launcher with a bento grid that resizes my apps based on how often I use them. Here's how it went.",
+          "link": "https://www.androidpolice.com/ditched-android-launcher-for-claude-build-home-screen-works-better/",
+          "publishedOn": "2026-12-20T20:00:10.000Z",
+          "wordCount": 6803,
+          "title": "Claude built me a custom Android launcher that sorts apps by use",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/claude-launcher-featured-full-home-screen.jpg",
+            "length": "3235",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/claude-launcher-featured-full-home-screen.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/brave-android-app-crucial-settings-change-install/",
+          "author": "Marvin Velasco",
+          "description": "Brave is one of those browsers that doesn't need extensions to work well. On the other hand, more built-in features mean more settings to tweak.",
+          "link": "https://www.androidpolice.com/brave-android-app-crucial-settings-change-install/",
+          "publishedOn": "2026-12-20T18:45:10.000Z",
+          "wordCount": 5016,
+          "title": "7 crucial settings I change as soon as I install Brave on Android",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/brave-browser-rating-nothing-phone.jpeg",
+            "length": "475",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/brave-browser-rating-nothing-phone.jpeg"
+        },
+        {
+          "id": "https://www.androidpolice.com/googles-now-playing-needs-on-device-detection-to-make-its-listening-stats-useful/",
+          "author": "Jon Gilbert",
+          "description": "I love the update, but it doesn't go far enough",
+          "link": "https://www.androidpolice.com/googles-now-playing-needs-on-device-detection-to-make-its-listening-stats-useful/",
+          "publishedOn": "2026-12-20T18:00:10.000Z",
+          "wordCount": 4667,
+          "title": "Now Playing is missing on-device listening and better automatic detection",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/now-playing-hero.jpg",
+            "length": "521",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/now-playing-hero.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/i-love-my-pixel-but-google-pixel-12-needs-these-6-upgrades-to-excite-me/",
+          "author": "Jade Bryan Jardinico",
+          "description": "The Pixel 12 needs more than another AI trick",
+          "link": "https://www.androidpolice.com/i-love-my-pixel-but-google-pixel-12-needs-these-6-upgrades-to-excite-me/",
+          "publishedOn": "2026-12-20T17:00:10.000Z",
+          "wordCount": 6674,
+          "title": "I love my Pixel, but the Pixel 12 needs these 6 upgrades to excite me again",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/google-pixel-11-pro-in-hand.JPG",
+            "length": "2218",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/google-pixel-11-pro-in-hand.JPG"
+        },
+        {
+          "id": "https://www.androidpolice.com/scam-proof-new-android-phone/",
+          "author": "Ben Khalesi",
+          "description": "A fake parcel text is coming soon and we are prepared",
+          "link": "https://www.androidpolice.com/scam-proof-new-android-phone/",
+          "publishedOn": "2026-12-20T16:00:10.000Z",
+          "wordCount": 5653,
+          "title": "A new Android phone is a gift for your parents and scammers (until you turn on 4 scam settings)",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/09/hand-holding-a-smartphone-with-glitch-effects-warning-icons-and-the-word-hacked-repeated-in-the-background.png",
+            "length": "1232",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/09/hand-holding-a-smartphone-with-glitch-effects-warning-icons-and-the-word-hacked-repeated-in-the-background.png"
+        },
+        {
+          "id": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
+          "author": "Khumail Thakur",
+          "description": "You speak of work!",
+          "link": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
+          "publishedOn": "2026-12-20T14:30:10.000Z",
+          "wordCount": 4928,
+          "title": "Claude Duet is replacing Google Gemini on my Android",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/claude_duetmain.jpg",
+            "length": "396",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/claude_duetmain.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/clear-sms-open-source-expense-tracker/",
+          "author": "Akshay Bhalla",
+          "description": "A message that helps me plan my finances",
+          "link": "https://www.androidpolice.com/clear-sms-open-source-expense-tracker/",
+          "publishedOn": "2026-12-20T13:45:10.000Z",
+          "wordCount": 5757,
+          "title": "Clear SMS turned my messy bank texts into a private budget tracker",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261216_104515903-portrait.jpg",
+            "length": "2154",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261216_104515903-portrait.jpg"
+        },
+        {
+          "id": "https://www.androidpolice.com/my-pixel-7-stops-updating-after-android-18-heres-why-i-still-wont-need-an-upgrade-in-2027/",
+          "author": "Justice Ekaeze",
+          "description": "The aging phone still juggles work, navigation, and AI apps, with one year of OS support left",
+          "link": "https://www.androidpolice.com/my-pixel-7-stops-updating-after-android-18-heres-why-i-still-wont-need-an-upgrade-in-2027/",
+          "publishedOn": "2026-12-20T13:00:10.000Z",
+          "wordCount": 5547,
+          "title": "My Pixel 7 stops updating after Android 18; here's why I still won't need an upgrade in 2027",
+          "enclosure": {
+            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/08/google-pixel-7-camera-hero-ap24.jpg",
+            "length": "371",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/08/google-pixel-7-camera-hero-ap24.jpg"
+        },
         {
           "id": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
           "author": "Jade Bryan Jardinico",
@@ -22801,216 +22726,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/10/google-photos-and-snapgate-icons-with-photo-thumbnails-a-folder-and-backup-toggle-switches.png"
-        },
-        {
-          "id": "https://www.androidpolice.com/i-tried-google-pixel-create-my-widget/",
-          "author": "Sanuj Bhatia",
-          "description": "Gemini made my home screen more useful",
-          "link": "https://www.androidpolice.com/i-tried-google-pixel-create-my-widget/",
-          "publishedOn": "2026-11-21T16:00:10.000Z",
-          "wordCount": 5290,
-          "title": "I let Gemini build 5 widgets for my Pixel home screen; the results surprised me",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/11/create-my-widget-hands-on-8.jpg",
-            "length": "2624885",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/11/create-my-widget-hands-on-8.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/xteink-x4-pro-and-base-stand-review/",
-          "author": "Mark Jansen",
-          "description": "The Xteink X4 Pro's terrible charger has been fixed by one accessory, making it a must-buy.",
-          "link": "https://www.androidpolice.com/xteink-x4-pro-and-base-stand-review/",
-          "publishedOn": "2026-11-21T16:00:10.000Z",
-          "wordCount": 5738,
-          "title": "I reviewed the Xteink X4 Pro, and its worst problem has been fixed by a $20 accessory",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/xteink-x4-pro-with-base-stand-by-books-1.jpg",
-            "length": "1228",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/xteink-x4-pro-with-base-stand-by-books-1.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/back-up-google-maps-timeline-location-history/",
-          "author": "Victor Opata",
-          "description": "Your Google Maps Timeline needs your attention",
-          "link": "https://www.androidpolice.com/back-up-google-maps-timeline-location-history/",
-          "publishedOn": "2026-11-21T15:30:10.000Z",
-          "wordCount": 6892,
-          "title": "Back up Google Maps Timeline now or lose years of location history",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/06/pxl_20260629_155621230-mp.jpg",
-            "length": "1262",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/06/pxl_20260629_155621230-mp.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/had-gemini-claude-build-tracker-app-only-one-made-android-home-screen/",
-          "author": "Haroun Adamu",
-          "description": "I gave Gemini and Claude the same prompt to build a no-code subscription tracker. Both worked at first, but only one survived a small change.",
-          "link": "https://www.androidpolice.com/had-gemini-claude-build-tracker-app-only-one-made-android-home-screen/",
-          "publishedOn": "2026-11-21T13:45:10.000Z",
-          "wordCount": 5366,
-          "title": "I asked Gemini and Claude to build a no-code subscription tracker",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/05/switched-from-gemini-to-claude.jpg",
-            "length": "470",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/05/switched-from-gemini-to-claude.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/nothing-phone-4-os-5-rumors-leaks/",
-          "author": "Marvin Velasco",
-          "description": "Nothing is giving me absolutely nothing to be excited about, from the delayed flagship to the lackluster software support.",
-          "link": "https://www.androidpolice.com/nothing-phone-4-os-5-rumors-leaks/",
-          "publishedOn": "2026-11-21T13:00:10.000Z",
-          "wordCount": 5247,
-          "title": "Nothing needs to make these changes before I buy another one of its phones",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/08/nothing-phone-3-back-table.JPG",
-            "length": "2914",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/08/nothing-phone-3-back-table.JPG"
-        },
-        {
-          "id": "https://www.androidpolice.com/android-17-rolling-out-to-more-motorola-phones-full-list/",
-          "author": "Jade Bryan Jardinico",
-          "description": "Motorola confirms Android 17 for more Razr, Edge, and Moto devices",
-          "link": "https://www.androidpolice.com/android-17-rolling-out-to-more-motorola-phones-full-list/",
-          "publishedOn": "2026-11-21T01:57:09.000Z",
-          "wordCount": 4851,
-          "title": "Android 17 is rolling out to more Motorola phones, here’s the full list",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/motorola-razr-fold-back-tree-1.JPG",
-            "length": "4652",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/motorola-razr-fold-back-tree-1.JPG"
-        },
-        {
-          "id": "https://www.androidpolice.com/nas-google-photos-features-backups/",
-          "author": "Akshay Bhalla",
-          "description": "NAS is great for local backups, but that's about it",
-          "link": "https://www.androidpolice.com/nas-google-photos-features-backups/",
-          "publishedOn": "2026-11-21T00:00:10.000Z",
-          "wordCount": 6811,
-          "title": "Even though I have a NAS, I still keep Google Photos on my phone; it's not for backups",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/google-photos-logo-surrounded-by-icons-representing-search-video-and-magic-editing-features.png",
-            "length": "855",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/google-photos-logo-surrounded-by-icons-representing-search-video-and-magic-editing-features.png"
-        },
-        {
-          "id": "https://www.androidpolice.com/separated-youtube-music-library-from-regular-youtube-without-paying-twice/",
-          "author": "Oluwaniyi Raji",
-          "description": "A second channel kept music out of my video feed",
-          "link": "https://www.androidpolice.com/separated-youtube-music-library-from-regular-youtube-without-paying-twice/",
-          "publishedOn": "2026-11-20T22:00:10.000Z",
-          "wordCount": 5258,
-          "title": "I separated my YouTube Music library from regular YouTube without paying twice",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/03/youtube-and-youtube-music-icons-with-a-magnifying-glass-highlighting-a-warning-sign-alongside-a-playlist-icon.png",
-            "length": "587",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/03/youtube-and-youtube-music-icons-with-a-magnifying-glass-highlighting-a-warning-sign-alongside-a-playlist-icon.png"
-        },
-        {
-          "id": "https://www.androidpolice.com/google-health-app-513-update/",
-          "author": "Timi Cantisano",
-          "description": "Plus, some other tweaks and additions",
-          "link": "https://www.androidpolice.com/google-health-app-513-update/",
-          "publishedOn": "2026-11-20T21:25:51.000Z",
-          "wordCount": 4619,
-          "title": "Google Health 5.13 adds a card that shows exactly when you're being tracked",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/06/fitbit-air-google-health-stats.JPG",
-            "length": "3014",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/06/fitbit-air-google-health-stats.JPG"
-        },
-        {
-          "id": "https://www.androidpolice.com/replaced-slow-chromecast-with-apple-tv-then-found-ways-to-reuse-old-dongle/",
-          "author": "Sanuj Bhatia",
-          "description": "Breathe new life into your old Chromecast and make it useful again",
-          "link": "https://www.androidpolice.com/replaced-slow-chromecast-with-apple-tv-then-found-ways-to-reuse-old-dongle/",
-          "publishedOn": "2026-11-20T20:00:13.000Z",
-          "wordCount": 5100,
-          "title": "I replaced my slow Chromecast with an Apple TV, then found 4 clever ways to reuse the old dongle",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/04/a-google-chromecast-with-some-icons-around-it.png",
-            "length": "579",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/04/a-google-chromecast-with-some-icons-around-it.png"
-        },
-        {
-          "id": "https://www.androidpolice.com/clicks-communicator-delayed-2027/",
-          "author": "Timi Cantisano",
-          "description": "We hate to see it happen",
-          "link": "https://www.androidpolice.com/clicks-communicator-delayed-2027/",
-          "publishedOn": "2026-11-20T19:37:21.000Z",
-          "wordCount": 4673,
-          "title": "The Clicks Communicator is getting delayed",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/clicks-communicator-hand.jpg",
-            "length": "8638",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/01/clicks-communicator-hand.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/never-share-on-google-photos-without-checking-settings/",
-          "author": "Anu Joy",
-          "description": "I wish I had checked these privacy settings sooner",
-          "link": "https://www.androidpolice.com/never-share-on-google-photos-without-checking-settings/",
-          "publishedOn": "2026-11-20T18:00:11.000Z",
-          "wordCount": 5050,
-          "title": "I never share a picture on Google Photos without checking these settings first",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/google-photos-bottom-bar-search-create-collections.jpg",
-            "length": "1169",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/google-photos-bottom-bar-search-create-collections.jpg"
-        },
-        {
-          "id": "https://www.androidpolice.com/settings-changed-google-keep-as-seamless-as-possible/",
-          "author": "Anu Joy",
-          "description": "Note-taking feels effortless now",
-          "link": "https://www.androidpolice.com/settings-changed-google-keep-as-seamless-as-possible/",
-          "publishedOn": "2026-11-20T18:00:11.000Z",
-          "wordCount": 5067,
-          "title": "5 settings I changed to make using Google Keep as seamless as possible",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/10/google-keep-logo-surrounded-by-floating-sticky-notes.png",
-            "length": "552",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/10/google-keep-logo-surrounded-by-floating-sticky-notes.png"
-        },
-        {
-          "id": "https://www.androidpolice.com/2024-amazon-kindle-paperwhite-deal-amazon-black-friday-sale/",
-          "author": "Patrick Farmer",
-          "description": "Go last-gen and save big on e-readers this Black Friday",
-          "link": "https://www.androidpolice.com/2024-amazon-kindle-paperwhite-deal-amazon-black-friday-sale/",
-          "publishedOn": "2026-11-20T17:21:34.000Z",
-          "wordCount": 4661,
-          "title": "The Amazon Kindle Paperwhite (2024) scores a rare discount during Amazon’s Black Friday sale",
-          "enclosure": {
-            "url": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/11/kindle-paperwhite-2024-review-book-pile.JPG",
-            "length": "19054",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/11/kindle-paperwhite-2024-review-book-pile.JPG"
         }
       ]
     },
@@ -23019,6 +22734,156 @@
       "feedUrl": "https://www.xda-developers.com/feed/",
       "siteUrl": "https://www.xda-developers.com",
       "articles": [
+        {
+          "id": "https://www.xda-developers.com/ssh-keys-replaced-passwords-across-my-network-and-the-whole-setup-took-twenty-minutes/",
+          "author": "Rich Edmonds",
+          "description": "Securing the network with key-based access (and why you'd want to).",
+          "link": "https://www.xda-developers.com/ssh-keys-replaced-passwords-across-my-network-and-the-whole-setup-took-twenty-minutes/",
+          "publishedOn": "2026-12-21T01:00:19.000Z",
+          "wordCount": 4785,
+          "title": "SSH keys replaced passwords across my network, and the whole setup took twenty minutes",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/ssh-key-generation-and-logging-in.jpg",
+            "length": "1845",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/ssh-key-generation-and-logging-in.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/started-running-ai-locally-save-money-but-thats-not-why-sticking-with-it/",
+          "author": "Parth Shah",
+          "description": "Saving money was just the beginning",
+          "link": "https://www.xda-developers.com/started-running-ai-locally-save-money-but-thats-not-why-sticking-with-it/",
+          "publishedOn": "2026-12-21T00:00:19.000Z",
+          "wordCount": 5335,
+          "title": "I started running AI locally to save money, but that's not why I'm sticking with it",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pros-of-local-ai.jpg",
+            "length": "1601",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pros-of-local-ai.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/i-gave-my-parents-access-to-my-jellyfin-server-with-tailscale-and-i-never-opened-a-single-port/",
+          "author": "Samir Makwana",
+          "description": "My router's port forwarding list stays empty.",
+          "link": "https://www.xda-developers.com/i-gave-my-parents-access-to-my-jellyfin-server-with-tailscale-and-i-never-opened-a-single-port/",
+          "publishedOn": "2026-12-20T23:00:19.000Z",
+          "wordCount": 5448,
+          "title": "I gave my parents access to my Jellyfin server with Tailscale, and I never opened a single port",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/tailscale-for-sharing-jellyfin-library.jpg",
+            "length": "437",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/tailscale-for-sharing-jellyfin-library.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/found-a-way-to-make-claude-code-explain-complex-topics-that-even-notebooklm-cant-replicate/",
+          "author": "Mahnoor Faisal",
+          "description": "My preferred learning style is apparently gossip",
+          "link": "https://www.xda-developers.com/found-a-way-to-make-claude-code-explain-complex-topics-that-even-notebooklm-cant-replicate/",
+          "publishedOn": "2026-12-20T22:30:19.000Z",
+          "wordCount": 4530,
+          "title": "I found a way to make Claude Code explain complex topics that even NotebookLM can't replicate",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/macbook-showing-gemini-notebook-s-maya-paper-explainer-in-front-of-claude-s-version-in-chrome.jpeg",
+            "length": "1392",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/macbook-showing-gemini-notebook-s-maya-paper-explainer-in-front-of-claude-s-version-in-chrome.jpeg"
+        },
+        {
+          "id": "https://www.xda-developers.com/reduce-ads-on-pixel-phone/",
+          "author": "Megan Ellis",
+          "description": "These tricks help get rid of promotional spam.",
+          "link": "https://www.xda-developers.com/reduce-ads-on-pixel-phone/",
+          "publishedOn": "2026-12-20T22:00:19.000Z",
+          "wordCount": 6057,
+          "title": "4 simple tweaks that cut the ads out of my Pixel phone, starting with Google's own apps",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/the-pixel-drop-screen-on-a-pixel-8-pro.jpg",
+            "length": "1033",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/the-pixel-drop-screen-on-a-pixel-8-pro.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/put-steam-library-nas-over-25gbe-games-load-almost-as-fast-as-local-ssd/",
+          "author": "Jasmine Mannan",
+          "description": "This might be the perfect way to free up space on your PC",
+          "link": "https://www.xda-developers.com/put-steam-library-nas-over-25gbe-games-load-almost-as-fast-as-local-ssd/",
+          "publishedOn": "2026-12-20T21:30:19.000Z",
+          "wordCount": 5702,
+          "title": "I put my Steam library on my NAS over 2.5GbE, and games load almost as fast as a local SSD",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/09/synology-nas-on-shelf.jpg",
+            "length": "2550",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/09/synology-nas-on-shelf.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+          "author": "Yash Patel",
+          "description": "Keep your tasks, ditch the limits, and take control.",
+          "link": "https://www.xda-developers.com/microsoft-is-retiring-to-do-app-in-2027-and-these-4-apps-can-replace-it/",
+          "publishedOn": "2026-12-20T21:00:19.000Z",
+          "wordCount": 5635,
+          "title": "Microsoft is retiring To Do App in 2027, and these 4 apps can replace it",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/opentod-microsoft-to-do-alternative.jpeg",
+            "length": "4280",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/opentod-microsoft-to-do-alternative.jpeg"
+        },
+        {
+          "id": "https://www.xda-developers.com/raspberry-pi-pico-w-turned-dualsense-into-wireless-pc-controller-no-cable/",
+          "author": "Samir Makwana",
+          "description": "Making the dongle to wireless",
+          "link": "https://www.xda-developers.com/raspberry-pi-pico-w-turned-dualsense-into-wireless-pc-controller-no-cable/",
+          "publishedOn": "2026-12-20T20:30:19.000Z",
+          "wordCount": 5518,
+          "title": "A $6 Raspberry Pi Pico W turned my DualSense into a wireless PC controller with no cable",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/raspberry-pi-pico-rp2040-as-wireless-dongle-for-playstation-dualsense-controller-on-pc.JPG",
+            "length": "269",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/raspberry-pi-pico-rp2040-as-wireless-dongle-for-playstation-dualsense-controller-on-pc.JPG"
+        },
+        {
+          "id": "https://www.xda-developers.com/i-play-my-snes-games-in-widescreen-with-bsnes-hd-and-mode-7-racers-look-like-new-remasters/",
+          "author": "Patrick O'Rourke",
+          "description": "Whether it's Super Mario Kart or F-Zero, BSNES' HD Mode 7 mod makes 3D SNES classics look way more modern.",
+          "link": "https://www.xda-developers.com/i-play-my-snes-games-in-widescreen-with-bsnes-hd-and-mode-7-racers-look-like-new-remasters/",
+          "publishedOn": "2026-12-20T20:00:19.000Z",
+          "wordCount": 5662,
+          "title": "I play my SNES games in widescreen with bsnes-hd, and Mode 7 racers look like new remasters",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/super-mario-kart-bsnes.jpg",
+            "length": "899",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/super-mario-kart-bsnes.jpg"
+        },
+        {
+          "id": "https://www.xda-developers.com/ditched-my-regular-screen-for-an-e-ink-display-it-broke-my-esp32-project/",
+          "author": "Jasmine Mannan",
+          "description": "E-ink isn't completely perfect",
+          "link": "https://www.xda-developers.com/ditched-my-regular-screen-for-an-e-ink-display-it-broke-my-esp32-project/",
+          "publishedOn": "2026-12-20T19:30:20.000Z",
+          "wordCount": 5447,
+          "title": "I ditched my regular screen for an e-ink display, and it broke my ESP32 project",
+          "enclosure": {
+            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/whatsapp-image-2026-10-02-at-15-44-49.jpeg",
+            "length": "152",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/whatsapp-image-2026-10-02-at-15-44-49.jpeg"
+        },
         {
           "id": "https://www.xda-developers.com/i-switched-my-gaming-pc-to-cachyos-and-the-framerates-werent-the-problem/",
           "author": "Ty Sherback",
@@ -27368,156 +27233,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/old-car-infotainment-screen.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/plex-is-killing-off-thetvdb-metadata-support-and-people-arent-happy/",
-          "author": "Simon Batt",
-          "description": "",
-          "link": "https://www.xda-developers.com/plex-is-killing-off-thetvdb-metadata-support-and-people-arent-happy/",
-          "publishedOn": "2026-11-21T04:00:11.000Z",
-          "wordCount": 4190,
-          "title": "Plex is killing off TheTVDB metadata support, and people aren’t happy",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/smart-tv-plex-main-screen-night-light.png",
-            "length": "5243",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/smart-tv-plex-main-screen-night-light.png"
-        },
-        {
-          "id": "https://www.xda-developers.com/microsoft-office-2024-professional-plus-for-windows-drops-to-just-3997-with-no-subscription/",
-          "author": "XDA Deals Desk",
-          "description": "Word, Excel, PowerPoint, and Outlook on one PC",
-          "link": "https://www.xda-developers.com/microsoft-office-2024-professional-plus-for-windows-drops-to-just-3997-with-no-subscription/",
-          "publishedOn": "2026-11-21T01:29:44.000Z",
-          "wordCount": 4155,
-          "title": "This Microsoft Office 2024 Lifetime License for Windows drops is only $39.97",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2025/08/copy-of-169-9.png",
-            "length": "2369",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2025/08/copy-of-169-9.png"
-        },
-        {
-          "id": "https://www.xda-developers.com/proxmox-ships-with-settings-that-quietly-waste-power-and-disk-space-and-one-cleanup-fixes-both/",
-          "author": "Ty Sherback",
-          "description": "Proxmox wastes power and SSD space by default, and 2 quick fixes reverse it",
-          "link": "https://www.xda-developers.com/proxmox-ships-with-settings-that-quietly-waste-power-and-disk-space-and-one-cleanup-fixes-both/",
-          "publishedOn": "2026-11-21T01:01:20.000Z",
-          "wordCount": 5694,
-          "title": "Proxmox ships with settings that waste power and disk space, and one cleanup fixes both",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/img_8376.jpg",
-            "length": "789",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/img_8376.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/open-source-browser-has-quietly-replaced-the-most-used-app-on-my-desktop/",
-          "author": "Yash Patel",
-          "description": "I thought Firefox was just for browsing until its built-in tools changed how I handle PDFs.",
-          "link": "https://www.xda-developers.com/open-source-browser-has-quietly-replaced-the-most-used-app-on-my-desktop/",
-          "publishedOn": "2026-11-21T00:00:20.000Z",
-          "wordCount": 5562,
-          "title": "This open-source browser has quietly replaced the most used app on my desktop",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/pdf-editing-firefox.jpeg",
-            "length": "2542",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/pdf-editing-firefox.jpeg"
-        },
-        {
-          "id": "https://www.xda-developers.com/tcls-nxtpaper-11-plus-drops-to-just-22798-with-a-free-stylus-and-flip-case/",
-          "author": "XDA Deals Desk",
-          "description": "Paper-like screen, 256GB of storage, but for Prime members only",
-          "link": "https://www.xda-developers.com/tcls-nxtpaper-11-plus-drops-to-just-22798-with-a-free-stylus-and-flip-case/",
-          "publishedOn": "2026-11-20T23:35:48.000Z",
-          "wordCount": 4108,
-          "title": "The TCL NXTPAPER 11 Plus drops to just $227.98 for Black Friday",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/04/tcl-nxtpaper-11-plus-android-tablet-edited.jpg",
-            "length": "520",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/04/tcl-nxtpaper-11-plus-android-tablet-edited.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/i-gave-an-old-android-phone-second-life-spotify-connect-stereo-it-cost-nothing/",
-          "author": "Dhruv Bhutani",
-          "description": "My spare phone and bookshelf speakers became a kitchen Spotify system for free",
-          "link": "https://www.xda-developers.com/i-gave-an-old-android-phone-second-life-spotify-connect-stereo-it-cost-nothing/",
-          "publishedOn": "2026-11-20T23:01:22.000Z",
-          "wordCount": 5594,
-          "title": "I gave an old Android phone a second life as a Spotify Connect stereo, and it cost nothing",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/librething-playing-music-on-spotify.jpeg",
-            "length": "964",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/librething-playing-music-on-spotify.jpeg"
-        },
-        {
-          "id": "https://www.xda-developers.com/google-apps-swapped-for-lightweight-alternatives-pixel-feels-faster/",
-          "author": "Yash Patel",
-          "description": "These lightweight replacements brought a refreshing change to my Pixel.",
-          "link": "https://www.xda-developers.com/google-apps-swapped-for-lightweight-alternatives-pixel-feels-faster/",
-          "publishedOn": "2026-11-20T22:31:21.000Z",
-          "wordCount": 5631,
-          "title": "4 Google apps I swapped for lightweight alternatives, and my Pixel feels faster",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/google-apps-replacement-pixel.jpeg",
-            "length": "2880",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/google-apps-replacement-pixel.jpeg"
-        },
-        {
-          "id": "https://www.xda-developers.com/replaced-homelab-notes-self-hosted-wikijs-3-instance-rewrite-worth-wait/",
-          "author": "Shekhar Vaidya",
-          "description": "Still early, but I’m sold.",
-          "link": "https://www.xda-developers.com/replaced-homelab-notes-self-hosted-wikijs-3-instance-rewrite-worth-wait/",
-          "publishedOn": "2026-11-20T22:01:22.000Z",
-          "wordCount": 5588,
-          "title": "I replaced my homelab notes with a self-hosted Wiki.js 3.0 instance, and the long-awaited rewrite was worth the wait",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/wiki-js-homelab-home-on-phone.jpeg",
-            "length": "788",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/wiki-js-homelab-home-on-phone.jpeg"
-        },
-        {
-          "id": "https://www.xda-developers.com/satechis-thunderbolt-5-cubedock-drops-to-just-31999-for-black-friday/",
-          "author": "XDA Deals Desk",
-          "description": "Thunderbolt 5 ports, card slots, and an NVMe bay",
-          "link": "https://www.xda-developers.com/satechis-thunderbolt-5-cubedock-drops-to-just-31999-for-black-friday/",
-          "publishedOn": "2026-11-20T21:34:21.000Z",
-          "wordCount": 4192,
-          "title": "The Satechi Thunderbolt 5 CubeDock drops to $319.99 for Black Friday",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/01/satechi_tb5-cubedock-lifestyle-1.jpg",
-            "length": "5877",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/01/satechi_tb5-cubedock-lifestyle-1.jpg"
-        },
-        {
-          "id": "https://www.xda-developers.com/gave-old-laptop-server-local-llm-job-every-night-reads-homelab-logs/",
-          "author": "Shekhar Vaidya",
-          "description": "My morning log check now takes seconds.",
-          "link": "https://www.xda-developers.com/gave-old-laptop-server-local-llm-job-every-night-reads-homelab-logs/",
-          "publishedOn": "2026-11-20T21:30:22.000Z",
-          "wordCount": 5096,
-          "title": "I gave my 9-year-old laptop server a local LLM job every night, and it reads my homelab logs so I don’t have to",
-          "enclosure": {
-            "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/dell-latitude-running-gemma-4-e2b.jpeg",
-            "length": "1970",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/dell-latitude-running-gemma-4-e2b.jpeg"
         }
       ]
     }
